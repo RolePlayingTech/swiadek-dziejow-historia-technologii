@@ -1,0 +1,65 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { EPOCHS } from "../data/epochs";
+import { BASE_PATH } from "../data/ecosystem";
+import { bindPolishOrphans } from "../lib/typography";
+
+const title = "Nie znaleziono strony (404) — Historia Technologii | Świadek Dziejów";
+const description =
+  "Szukany adres w kompendium Historia Technologii nie istnieje. Przejdź do głównej osi 10 epok lub wybierz jedną z monografii tematycznych.";
+---
+
+<BaseLayout title={title} description={description} noindex={true}>
+  <section class="hub-hero" style="padding-bottom: 64px;">
+    <div class="wrap">
+      <span class="eyebrow-badge">Błąd 404 · Zaginiony zwój archiwalny</span>
+      <h1 class="hub-hero__title" style="font-size: clamp(2.2rem, 5vw, 4rem);">
+        Nie odnaleziono <em>tego adresu</em>
+      </h1>
+      <p class="hub-hero__lead">
+        {
+          bindPolishOrphans(
+            "Podany adres w dziale Historia Technologii nie istnieje lub został błędnie wpisany. Wybierz poniżej powrót na oś czasu, jedną z dziesięciu monografii epok albo przejdź do głównego portalu Świadek Dziejów."
+          )
+        }
+      </p>
+
+      <div class="hub-hero__actions">
+        <a class="btn btn--primary" href={BASE_PATH}>
+          ← Otwórz oś Historii Technologii
+        </a>
+        <a class="btn" href="https://swiadek-dziejow.pl/">
+          Strona główna Świadek Dziejów
+        </a>
+        <a class="btn" href="/artykuly-historyczne">
+          Artykuły historyczne
+        </a>
+        <a
+          class="btn btn--tech"
+          href="https://www.youtube.com/@swiadek_dziejow"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Kanał YouTube @swiadek_dziejow ↗
+        </a>
+      </div>
+
+      <h2 style="font-size: 1.4rem; margin: 40px 0 18px;">
+        Przejdź bezpośrednio do wybranej epoki (01–10)
+      </h2>
+      <div class="drawer-epochs-grid">
+        {
+          EPOCHS.map((ep) => (
+            <a class="drawer-epoch-link" href={`${BASE_PATH}/${ep.slug}`}>
+              <span class="drawer-epoch-num">{ep.numLabel}</span>
+              <span class="drawer-epoch-meta">
+                <span class="drawer-epoch-name">{ep.title}</span>
+                <span class="drawer-epoch-range">{ep.yearRange}</span>
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</BaseLayout>

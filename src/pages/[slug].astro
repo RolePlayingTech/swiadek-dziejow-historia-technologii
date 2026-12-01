@@ -1,0 +1,202 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import EpochSection from "../components/EpochSection.astro";
+import { EPOCHS } from "../data/epochs";
+import { BASE_PATH, SITE_ORIGIN } from "../data/ecosystem";
+import type { EpochData } from "../data/types";
+import { bindPolishOrphans } from "../lib/typography";
+
+export function getStaticPaths() {
+  return EPOCHS.map((epoch, idx) => ({
+    params: { slug: epoch.slug },
+    props: {
+      epoch,
+      prevEpoch: idx > 0 ? EPOCHS[idx - 1] : null,
+      nextEpoch: idx + 1 < EPOCHS.length ? EPOCHS[idx + 1] : null,
+    },
+  }));
+}
+
+interface Props {
+  epoch: EpochData;
+  prevEpoch: EpochData | null;
+  nextEpoch: EpochData | null;
+}
+
+const { epoch, prevEpoch, nextEpoch } = Astro.props;
+const canonicalPath = `${BASE_PATH}/${epoch.slug}`;
+const fullUrl = `${SITE_ORIGIN}${canonicalPath}`;
+
+const verifiedVideoObjects = epoch.videos
+  .filter((v) => Boolean(v.uploadDate))
+  .map((v) => ({
+    "@type": "VideoObject",
+    name: v.title,
+    description: v.caption,
+    thumbnailUrl: [`https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg`],
+    uploadDate: v.uploadDate,
+    ...(v.durationIso ? { duration: v.durationIso } : {}),
+    contentUrl: `https://www.youtube.com/watch?v=${v.youtubeId}`,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${v.youtubeId}`,
+    inLanguage: "pl-PL",
+  }));
+
+const epochJsonLd: Array<Record<string, unknown>> = [
+  {
+    "@type": "Article",
+    "@id": `${fullUrl}#article`,
+    headline: `${epoch.title} (${epoch.yearRange}) — Epoka ${epoch.numLabel} Historii Technologii`,
+    description: epoch.seoDescription,
+    url: fullUrl,
+    inLanguage: "pl-PL",
+    datePublished: "2026-03-26",
+    dateModified: "2026-12-01",
+    image: `${SITE_ORIGIN}${epoch.ogImage}`,
+    author: {
+      "@type": "Person",
+      "@id": "https://swiadek-dziejow.pl/o-projekcie#autor",
+      name: "Grzegorz Stuczyński",
+      url: "https://swiadek-dziejow.pl/o-projekcie#autor",
+    },
+    publisher: { "@id": "https://swiadek-dziejow.pl/#organization" },
+    isPartOf: { "@id": `${SITE_ORIGIN}${BASE_PATH}#collection` },
+  },
+  {
+    "@type": "LearningResource",
+    "@id": `${fullUrl}#resource`,
+    name: `${epoch.title} (${epoch.yearRange})`,
+    url: fullUrl,
+    inLanguage: "pl-PL",
+    learningResourceType: "Historical Monograph & Interactive Timeline",
+    educationalUse: "Samokształcenie i edukacja historyczna",
+    about: epoch.inventions.map((i) => i.name),
+    author: { "@id": "https://swiadek-dziejow.pl/#organization" },
+  },
+  {
+    "@type": "BreadcrumbList",
+    "@id": `${fullUrl}#breadcrumbs`,
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Świadek Dziejów",
+        item: "https://swiadek-dziejow.pl/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Historia Technologii",
+        item: `${SITE_ORIGIN}${BASE_PATH}`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: `${epoch.numLabel}. ${epoch.title}`,
+        item: fullUrl,
+      },
+    ],
+  },
+  ...(epoch.faq.length > 0
+    ? [
+        {
+          "@type": "FAQPage",
+          "@id": `${fullUrl}#faq`,
+          mainEntity: epoch.faq.map((q) => ({
+            "@type": "Question",
+            name: q.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: q.answer,
+            },
+          })),
+        },
+      ]
+    : []),
+  ...verifiedVideoObjects,
+];
+---
+
+<BaseLayout
+  title={epoch.seoTitle}
+  description={epoch.seoDescription}
+  canonicalPath={canonicalPath}
+  ogImagePath={epoch.ogImage}
+  ogImageAlt={`${epoch.title} (${epoch.yearRange}) — Historia Technologii | Świadek Dziejów`}
+  ogType="article"
+  isHub={false}
+  activeEpochSlug={epoch.slug}
+  preloadImage={epoch.imageWebp}
+  jsonLdGraph={epochJsonLd}
+>
+  <EpochSection epoch={epoch} isSubpage={true} />
+
+  {
+    epoch.faq.length > 0 && (
+      <section class="faq-section" aria-labelledby="epochFaqHeading">
+        <div class="wrap">
+          <span class="section-kicker">Pytania i odpowiedzi źródłowe · Epoka {epoch.numLabel}</span>
+          <h2 id="epochFaqHeading" style="margin-bottom: 24px;">
+            Najczęstsze pytania: {bindPolishOrphans(epoch.title)}
+          </h2>
+
+          <div class="faq-grid">
+            {epoch.faq.map((item, fIdx) => (
+              <details class="invention-card" open={fIdx === 0}>
+                <summary class="invention-card__header">
+                  <span class="invention-card__index">Q{fIdx + 1}</span>
+                  <span class="invention-card__title-group">
+                    <span class="invention-card__name">{bindPolishOrphans(item.question)}</span>
+                  </span>
+                  <span class="invention-card__toggle" aria-hidden="true">+</span>
+                </summary>
+                <div class="invention-card__body">
+                  <p class="invention-card__desc" style="padding-top: 14px; margin-bottom: 0;">
+                    {bindPolishOrphans(item.answer)}
+                  </p>
+                </div>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <nav class="wrap epoch-pager" aria-label="Nawigacja między kolejnymi epokami">
+    {
+      prevEpoch ? (
+        <a class="epoch-pager__card" href={`${BASE_PATH}/${prevEpoch.slug}`}>
+          <span class="epoch-pager__dir">← Poprzednia epoka ({prevEpoch.numLabel}/10)</span>
+          <span class="epoch-pager__name">{prevEpoch.title}</span>
+        </a>
+      ) : (
+        <a class="epoch-pager__card" href={BASE_PATH}>
+          <span class="epoch-pager__dir">← Powrót do osi głównej</span>
+          <span class="epoch-pager__name">Wszystkie 10 epok i Drzewo Zależności</span>
+        </a>
+      )
+    }
+
+    {
+      nextEpoch ? (
+        <a
+          class="epoch-pager__card"
+          href={`${BASE_PATH}/${nextEpoch.slug}`}
+          style="text-align: right;"
+        >
+          <span class="epoch-pager__dir">Następna epoka ({nextEpoch.numLabel}/10) →</span>
+          <span class="epoch-pager__name">{nextEpoch.title}</span>
+        </a>
+      ) : (
+        <a
+          class="epoch-pager__card"
+          href={`${BASE_PATH}#quiz-inzyniera`}
+          style="text-align: right;"
+        >
+          <span class="epoch-pager__dir">Podsumowanie podróży →</span>
+          <span class="epoch-pager__name">Rozwiąż Quiz Inżyniera Dziejów</span>
+        </a>
+      )
+    }
+  </nav>
+</BaseLayout>

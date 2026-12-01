@@ -1,0 +1,247 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import EpochSection from "../components/EpochSection.astro";
+import LineageExplorer from "../components/LineageExplorer.astro";
+import HistoryQuiz from "../components/HistoryQuiz.astro";
+import {
+  EPOCHS,
+  TOTAL_EVENTS_COUNT,
+  TOTAL_INVENTIONS_COUNT,
+  TOTAL_POLISH_TRACES_COUNT,
+} from "../data/epochs";
+import {
+  BASE_PATH,
+  HORIZONTAL_MILESTONES,
+  INTERSTITIAL_QUOTES,
+  SITE_ORIGIN,
+} from "../data/ecosystem";
+import { bindPolishOrphans } from "../lib/typography";
+
+const pageTitle =
+  "Historia Technologii — Od kamiennego topora do sztucznej inteligencji | Świadek Dziejów";
+const pageDescription =
+  "Interaktywna oś czasu i 10 monografii epok historii techniki (3,3 mln p.n.e. – XXI w.): ponad 65 wynalazków, przełomy, kryzysy i polski wkład w naukę światową.";
+
+const hubJsonLd: Array<Record<string, unknown>> = [
+  {
+    "@type": "CollectionPage",
+    "@id": `${SITE_ORIGIN}${BASE_PATH}#collection`,
+    name: pageTitle,
+    url: `${SITE_ORIGIN}${BASE_PATH}`,
+    inLanguage: "pl-PL",
+    description: pageDescription,
+    isPartOf: { "@id": "https://swiadek-dziejow.pl/#website" },
+    author: { "@id": "https://swiadek-dziejow.pl/#organization" },
+    hasPart: EPOCHS.map((ep) => ({
+      "@type": "Article",
+      position: ep.index,
+      headline: `${ep.numLabel}. ${ep.title} (${ep.yearRange})`,
+      url: `${SITE_ORIGIN}${BASE_PATH}/${ep.slug}`,
+    })),
+  },
+  {
+    "@type": "LearningResource",
+    "@id": `${SITE_ORIGIN}${BASE_PATH}#resource`,
+    name: "Historia Technologii — Oś czasu, Drzewo Zależności i Quiz Inżyniera Dziejów",
+    url: `${SITE_ORIGIN}${BASE_PATH}`,
+    inLanguage: "pl-PL",
+    learningResourceType: ["Interactive Timeline", "Educational Article Series", "Quiz"],
+    educationalUse: "Samokształcenie, edukacja historyczna i popularyzacja nauki",
+    about: ["Historia technologii", "Historia nauki", "Wynalazki", "Polscy wynalazcy"],
+    author: { "@id": "https://swiadek-dziejow.pl/#organization" },
+    isPartOf: { "@id": "https://swiadek-dziejow.pl/#website" },
+  },
+  {
+    "@type": "BreadcrumbList",
+    "@id": `${SITE_ORIGIN}${BASE_PATH}#breadcrumbs`,
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Świadek Dziejów",
+        item: "https://swiadek-dziejow.pl/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Historia Technologii",
+        item: `${SITE_ORIGIN}${BASE_PATH}`,
+      },
+    ],
+  },
+];
+
+const introQuote = INTERSTITIAL_QUOTES.find((q) => q.afterEpochIndex === 0);
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonicalPath={BASE_PATH}
+  ogImagePath="/historia-technologii/og-historia-technologii.jpg"
+  isHub={true}
+  preloadImage="/historia-technologii/images/epochs/stone.webp"
+  jsonLdGraph={hubJsonLd}
+>
+  <section class="hub-hero" aria-labelledby="hubHeroTitle">
+    <div class="hub-hero__glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hub-hero__grid">
+        <div>
+          <span class="eyebrow-badge">3 300 000 p.n.e. – 2026 n.e. · 10 epok · Krytyka źródeł</span>
+          <h1 class="hub-hero__title" id="hubHeroTitle">
+            Historia <em>Technologii</em>
+          </h1>
+          <p class="hub-hero__lead">
+            {
+              bindPolishOrphans(
+                "Prześledź drogę ludzkiego umysłu od rdzeni krzemiennych z Lomekwi i kopalń w Krzemionkach, przez prasę Gutenberga, lampę Łukasiewicza i złamanie Enigmy przez polskich kryptologów, aż po litografię EUV i modele sztucznej inteligencji."
+              )
+            }
+          </p>
+          <div class="hub-hero__actions">
+            <a class="btn btn--primary" href="#epoch-stone">
+              Rozpocznij od Epoki 01 ↓
+            </a>
+            <a class="btn btn--tech" href="#drzewo-zaleznosci">
+              Drzewo zależności wynalazków
+            </a>
+            <a class="btn" href="#quiz-inzyniera">
+              Quiz Inżyniera Dziejów (10 pytań)
+            </a>
+          </div>
+        </div>
+
+        <div class="hub-hero__visual">
+          <img
+            src="/historia-technologii/images/epochs/stone.webp"
+            width="640"
+            height="640"
+            alt="Obróbka krzemienia przy ognisku jaskiniowym — symboliczny początek 3,3 mln lat dziejów techniki"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <div class="hub-hero__visual-caption">
+            Od łupanego kamienia po krzem monokrystaliczny — ciągłość ludzkiego warsztatu
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="counters-strip" aria-label="Podsumowanie kompendium">
+    <div class="counter-cell">
+      <div class="counter-cell__num">3,3 mln</div>
+      <div class="counter-cell__label">lat udokumentowanych narzędzi</div>
+    </div>
+    <div class="counter-cell">
+      <div class="counter-cell__num">10 epok · {TOTAL_INVENTIONS_COUNT} kart</div>
+      <div class="counter-cell__label">monografii epok i opisów wynalazków</div>
+    </div>
+    <div class="counter-cell">
+      <div class="counter-cell__num">{TOTAL_POLISH_TRACES_COUNT} wątków</div>
+      <div class="counter-cell__label">polskiego wkładu w naukę i technikę</div>
+    </div>
+  </section>
+
+  <section class="milestones-section" aria-labelledby="milestonesHeading">
+    <div class="wrap">
+      <div class="section-heading-row">
+        <div>
+          <span class="section-kicker">Mapa podróży · 10 epok</span>
+          <h2 id="milestonesHeading">Dziesięć punktów zwrotnych cywilizacji</h2>
+        </div>
+        <p style="max-width: 480px; color: var(--muted); font-size: 0.95rem;">
+          {
+            bindPolishOrphans(
+              "Każda karta prowadzi do odpowiedniego rozdziału na osi czasu; w nagłówku każdej epoki otworzysz również jej pełną, osobną monografię z sekcją FAQ."
+            )
+          }
+        </p>
+      </div>
+
+      <div class="milestones-grid">
+        {
+          HORIZONTAL_MILESTONES.map((ms) => (
+            <a class="milestone-card" href={ms.epochAnchor} data-milestone-jump={ms.epochSlug}>
+              <div class="milestone-card__top">
+                <span class="milestone-card__roman">{ms.symbol}</span>
+                <span class="milestone-card__year">{ms.year}</span>
+              </div>
+              <div class="milestone-card__label">{bindPolishOrphans(ms.label)}</div>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  {
+    introQuote && (
+      <div class="interstitial-quote">
+        <div class="wrap">
+          <blockquote>
+            <p>„{bindPolishOrphans(introQuote.text)}”</p>
+            <cite>— {introQuote.cite}</cite>
+          </blockquote>
+        </div>
+      </div>
+    )
+  }
+
+  <div class="filter-toolbar" role="region" aria-label="Filtrowanie wydarzeń i wynalazków">
+    <div class="wrap filter-toolbar__inner">
+      <div class="filter-pills" role="group" aria-label="Kategoria wydarzeń">
+        <button type="button" class="filter-pill" data-filter-mode="all" aria-pressed="true">
+          Wszystkie ({TOTAL_EVENTS_COUNT} wydarzeń · {TOTAL_INVENTIONS_COUNT} wynalazków)
+        </button>
+        <button type="button" class="filter-pill" data-filter-mode="polish" aria-pressed="false">
+          Polski ślad ({TOTAL_POLISH_TRACES_COUNT})
+        </button>
+        <button type="button" class="filter-pill" data-filter-mode="success" aria-pressed="false">
+          Przełomy
+        </button>
+        <button type="button" class="filter-pill" data-filter-mode="failure" aria-pressed="false">
+          Kryzysy i lekcje
+        </button>
+      </div>
+
+      <div class="filter-search-wrap">
+        <label class="sr-only" for="timelineSearchInput">Szukaj wynalazku, postaci lub daty</label>
+        <input
+          type="search"
+          id="timelineSearchInput"
+          class="filter-search"
+          placeholder="Szukaj (np. Enigma, Czochralski, druk, mRNA)…"
+          autocomplete="off"
+        />
+      </div>
+
+      <span class="filter-status" id="filterStatusLive" aria-live="polite"></span>
+    </div>
+  </div>
+
+  {
+    EPOCHS.map((ep) => {
+      const afterQuote = INTERSTITIAL_QUOTES.find((q) => q.afterEpochIndex === ep.index);
+      return (
+        <>
+          <EpochSection epoch={ep} isSubpage={false} />
+          {afterQuote && (
+            <div class="interstitial-quote">
+              <div class="wrap">
+                <blockquote>
+                  <p>„{bindPolishOrphans(afterQuote.text)}”</p>
+                  <cite>— {afterQuote.cite}</cite>
+                </blockquote>
+              </div>
+            </div>
+          )}
+        </>
+      );
+    })
+  }
+
+  <LineageExplorer />
+  <HistoryQuiz />
+</BaseLayout>

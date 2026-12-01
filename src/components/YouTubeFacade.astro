@@ -1,0 +1,57 @@
+---
+import type { EpochVideo } from "../data/types";
+import { bindPolishOrphans } from "../lib/typography";
+
+interface Props {
+  video: EpochVideo;
+  epochSlug: string;
+}
+
+const { video, epochSlug } = Astro.props;
+const safeId = video.youtubeId.replace(/[^A-Za-z0-9_-]/g, "").slice(0, 11);
+const thumbUrl = `https://i.ytimg.com/vi/${safeId}/hqdefault.jpg`;
+const ariaLabel = `Odtwórz film Świadka Dziejów: ${video.title}`;
+---
+
+<figure class="yt-embed">
+  <button
+    type="button"
+    class="yt-frame"
+    data-yt={safeId}
+    data-yt-epoch={epochSlug}
+    data-yt-title={video.title}
+    aria-label={ariaLabel}
+  >
+    <img
+      class="yt-thumb"
+      src={thumbUrl}
+      width="480"
+      height="360"
+      alt=""
+      loading="lazy"
+      decoding="async"
+    />
+    <span class="yt-play" aria-hidden="true">
+      <svg viewBox="0 0 68 48" width="72" height="50">
+        <path
+          class="yt-btn"
+          d="M66.5 7.7c-.8-2.9-2.5-5.2-5.4-6C55.8.7 34 .7 34 .7s-21.8 0-27.1 1c-2.9.8-4.6 3.1-5.4 6C.5 13 .5 24 .5 24s0 11 1 16.3c.8 2.9 2.5 5.2 5.4 6 5.3 1 27.1 1 27.1 1s21.8 0 27.1-1c2.9-.8 4.6-3.1 5.4-6 1-5.3 1-16.3 1-16.3s0-11-1-16.3z"
+        ></path>
+        <path d="M27 34.5 45 24 27 13.5z" fill="#fff"></path>
+      </svg>
+    </span>
+  </button>
+  <figcaption>
+    <strong>{bindPolishOrphans(video.title)}</strong> — {bindPolishOrphans(video.caption)}
+  </figcaption>
+  <a
+    class="yt-watch-link"
+    href={`https://www.youtube.com/watch?v=${safeId}`}
+    target="_blank"
+    rel="noopener noreferrer"
+    data-yt-outbound={safeId}
+    data-yt-loc={`epoch_${epochSlug}`}
+  >
+    Otwórz na YouTube (@swiadek_dziejow) ↗
+  </a>
+</figure>

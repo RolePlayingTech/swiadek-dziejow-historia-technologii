@@ -1,0 +1,90 @@
+---
+import { EPOCHS } from "../data/epochs";
+import { BASE_PATH } from "../data/ecosystem";
+import { bindPolishOrphans } from "../lib/typography";
+---
+
+<footer class="site-footer" aria-label="Stopka ekosystemu Świadek Dziejów">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-title">Świadek Dziejów</div>
+        <p class="footer-brand-desc">
+          {
+            bindPolishOrphans(
+              "Popularyzacja historii Polski, świata i techniki oparta na źródłach naukowych, krytycznej weryfikacji faktów i szacunku dla czytelnika."
+            )
+          }
+        </p>
+        <a
+          class="btn btn--primary"
+          href="https://www.youtube.com/@swiadek_dziejow"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-yt-outbound="channel"
+          data-yt-loc="footer_cta"
+        >
+          Subskrybuj @swiadek_dziejow ↗
+        </a>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Epoki (01–05)</div>
+        <ul class="footer-links">
+          {
+            EPOCHS.slice(0, 5).map((ep) => (
+              <li>
+                <a href={`${BASE_PATH}/${ep.slug}`}>
+                  {ep.numLabel}. {ep.title}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Epoki (06–10)</div>
+        <ul class="footer-links">
+          {
+            EPOCHS.slice(5, 10).map((ep) => (
+              <li>
+                <a href={`${BASE_PATH}/${ep.slug}`}>
+                  {ep.numLabel}. {ep.title}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Ekosystem portalu</div>
+        <ul class="footer-links">
+          <li><a href="https://swiadek-dziejow.pl/" data-eco-dest="portal_home">Strona główna</a></li>
+          <li><a href="/artykuly-historyczne" data-eco-dest="/artykuly-historyczne">Artykuły historyczne</a></li>
+          <li><a href="/historia-polski/" data-eco-dest="/historia-polski/">Historia Polski (22 rozdziały)</a></li>
+          <li>
+            <a
+              href="https://atlas.swiadek-dziejow.pl"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-eco-dest="https://atlas.swiadek-dziejow.pl"
+            >
+              Atlas Historii Świata ↗
+            </a>
+          </li>
+          <li><a href="/milionerzy-1923" data-eco-dest="/milionerzy-1923">Milionerzy bez chleba (1923)</a></li>
+          <li><a href="/wielki-trebusz" data-eco-dest="/wielki-trebusz">Wielki Trebusz 3D</a></li>
+          <li><a href="/warsztat-historyczny" data-eco-dest="/warsztat-historyczny">Warsztat historyczny</a></li>
+          <li><a href="/o-projekcie" data-eco-dest="/o-projekcie">O projekcie i autorze</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Świadek Dziejów · Historia Technologii (3,3 mln p.n.e. – XXI w.)</span>
+      <span>Projekt Grzegorza Stuczyńskiego / roleplayinglife</span>
+    </div>
+  </div>
+</footer>

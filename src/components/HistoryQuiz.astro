@@ -1,0 +1,71 @@
+---
+import { HISTORY_TECH_QUIZ } from "../data/quiz";
+import { bindPolishOrphans } from "../lib/typography";
+---
+
+<section class="quiz-section" id="quiz-inzyniera" aria-labelledby="quizTitle">
+  <div class="wrap">
+    <div class="section-heading-row">
+      <div>
+        <span class="section-kicker">Sprawdź warsztat krytyczny · 10 pytań źródłowych</span>
+        <h2 id="quizTitle">Quiz Inżyniera Dziejów</h2>
+      </div>
+      <p style="max-width: 520px; color: var(--muted); font-size: 0.96rem;">
+        {
+          bindPolishOrphans(
+            "Oddziel ustalone fakty historyczne od obiegowych mitów popkultury — od kół garncarskich Mezopotamii i Biblioteki Aleksandryjskiej po Enigmę, metodę Czochralskiego i lądowanie Falcona 9."
+          )
+        }
+      </p>
+    </div>
+
+    <div
+      class="quiz-box"
+      id="techQuizRoot"
+      data-quiz-payload={JSON.stringify(HISTORY_TECH_QUIZ)}
+    >
+      <div class="quiz-progress">
+        <span id="quizStepCounter">Pytanie 1 z {HISTORY_TECH_QUIZ.length}</span>
+        <span id="quizEpochTag">{HISTORY_TECH_QUIZ[0]?.epochLabel}</span>
+        <span id="quizScoreCounter">Wynik: 0 pkt</span>
+      </div>
+
+      <h3 class="quiz-question-title" id="quizQuestionText">
+        {bindPolishOrphans(HISTORY_TECH_QUIZ[0]?.question ?? "")}
+      </h3>
+
+      <div class="quiz-options" id="quizOptionsList" role="group" aria-labelledby="quizQuestionText">
+        {
+          HISTORY_TECH_QUIZ[0]?.options.map((opt, idx) => (
+            <button type="button" class="quiz-option" data-option-idx={idx}>
+              {bindPolishOrphans(opt)}
+            </button>
+          ))
+        }
+      </div>
+
+      <div class="quiz-feedback" id="quizFeedbackBox" hidden aria-live="polite">
+        <div class="quiz-feedback__verdict" id="quizFeedbackVerdict"></div>
+        <p id="quizFeedbackExplanation" style="color: var(--muted); font-size: 0.95rem;"></p>
+        <div class="quiz-feedback__actions">
+          <a
+            id="quizSourceLink"
+            class="event-related-link"
+            href={HISTORY_TECH_QUIZ[0]?.sourceHref ?? "/historia-technologii"}
+          >
+            {HISTORY_TECH_QUIZ[0]?.sourceLabel}
+          </a>
+          <button type="button" class="btn btn--primary" id="quizNextBtn">
+            Następne pytanie →
+          </button>
+        </div>
+      </div>
+
+      <noscript>
+        <p style="margin-top: 16px; color: var(--muted); font-size: 0.92rem;">
+          Włącz obsługę JavaScript, aby rozwiązać interaktywny quiz, lub przejdź bezpośrednio do 10 monografii epok powyżej.
+        </p>
+      </noscript>
+    </div>
+  </div>
+</section>

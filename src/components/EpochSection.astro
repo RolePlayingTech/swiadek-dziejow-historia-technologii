@@ -1,0 +1,299 @@
+---
+import type { EpochData } from "../data/types";
+import { BASE_PATH } from "../data/ecosystem";
+import { bindPolishOrphans } from "../lib/typography";
+import YouTubeFacade from "./YouTubeFacade.astro";
+
+interface Props {
+  epoch: EpochData;
+  isSubpage?: boolean;
+}
+
+const { epoch, isSubpage = false } = Astro.props;
+const TitleTag = isSubpage ? "h1" : "h2";
+const SubHeadingTag = isSubpage ? "h2" : "h3";
+const EventHeadingTag = isSubpage ? "h3" : "h4";
+---
+
+<section
+  class="epoch"
+  id={`epoch-${epoch.id}`}
+  data-epoch={epoch.id}
+  data-epoch-slug={epoch.slug}
+>
+  <div class:list={["epoch__hero", { "epoch__hero--subpage": isSubpage }]}>
+    {
+      epoch.ambientEffect && (
+        <canvas
+          class="epoch__canvas"
+          data-ambient={epoch.ambientEffect}
+          aria-hidden="true"
+        />
+      )
+    }
+
+    <div class="wrap">
+      {
+        isSubpage && (
+          <nav class="breadcrumbs" aria-label="Ścieżka nawigacji">
+            <a href="https://swiadek-dziejow.pl/" data-eco-dest="portal_home">Świadek Dziejów</a>
+            <span aria-hidden="true">/</span>
+            <a href={BASE_PATH}>Historia Technologii</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">
+              Epoka {epoch.numLabel}: {epoch.title}
+            </span>
+          </nav>
+        )
+      }
+
+      <div class="epoch__hero-grid">
+        <div>
+          <div class="epoch__meta-bar">
+            <span class="epoch__number">EPOKA {epoch.numLabel} / 10</span>
+            <span class="epoch__range">{epoch.yearRange}</span>
+          </div>
+
+          <TitleTag class="epoch__title">{bindPolishOrphans(epoch.title)}</TitleTag>
+          <p class="epoch__subtitle">{bindPolishOrphans(epoch.subtitle)}</p>
+          <p class="epoch__lead">{bindPolishOrphans(epoch.description)}</p>
+
+          {
+            !isSubpage ? (
+              <a class="epoch__subpage-link" href={`${BASE_PATH}/${epoch.slug}`}>
+                <span>Otwórz osobną monografię epoki i FAQ</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            ) : (
+              <a class="epoch__subpage-link" href={`${BASE_PATH}#epoch-${epoch.id}`}>
+                <span aria-hidden="true">←</span>
+                <span>Wróć do pełnej osi 10 epok</span>
+              </a>
+            )
+          }
+        </div>
+
+        <div class="epoch__artwork-frame">
+          <img
+            src={epoch.imageWebp}
+            width="640"
+            height="640"
+            alt={epoch.imageAlt}
+            loading={isSubpage || epoch.index <= 2 ? "eager" : "lazy"}
+            decoding="async"
+            fetchpriority={isSubpage ? "high" : undefined}
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="epoch__body">
+    <div class="wrap">
+      <div class="stats-row" aria-label={`Kluczowe liczby epoki ${epoch.title}`}>
+        {
+          epoch.stats.map((st) => (
+            <div class="stat-block">
+              <div class="stat-num">{st.number}</div>
+              <div class="stat-label">{bindPolishOrphans(st.label)}</div>
+            </div>
+          ))
+        }
+      </div>
+
+      <div class="epoch__narrative-cols">
+        {
+          epoch.content.slice(0, 2).map((paragraph, idx) => (
+            <p class:list={["epoch__paragraph", { "epoch__paragraph--dropcap": idx === 0 }]}>
+              {bindPolishOrphans(paragraph)}
+            </p>
+          ))
+        }
+      </div>
+
+      <blockquote class="pull-quote">
+        <p>„{bindPolishOrphans(epoch.pullQuote.text)}”</p>
+        <cite>— {bindPolishOrphans(epoch.pullQuote.attribution)}</cite>
+      </blockquote>
+
+      <div class="epoch__narrative-cols">
+        {
+          epoch.content.slice(2).map((paragraph) => (
+            <p class="epoch__paragraph">{bindPolishOrphans(paragraph)}</p>
+          ))
+        }
+      </div>
+
+      {
+        epoch.editorialNotes.length > 0 && (
+          <div class="editorial-notes-list">
+            {epoch.editorialNotes.map((note) => (
+              <aside class="editorial-note" aria-label={note.badge}>
+                <div class="editorial-note__badge">{bindPolishOrphans(note.badge)}</div>
+                <p class="editorial-note__body">{bindPolishOrphans(note.body)}</p>
+                <div class="editorial-note__sources">Źródła: {note.sources}</div>
+              </aside>
+            ))}
+          </div>
+        )
+      }
+
+      <SubHeadingTag class="subsection-heading">
+        <span>Kluczowe wydarzenia ({epoch.events.length})</span>
+        <span class="subsection-heading__tag">Układ ściśle chronologiczny</span>
+      </SubHeadingTag>
+
+      <div class="events-timeline">
+        {
+          epoch.events.map((ev) => (
+            <article
+              class="event-row"
+              data-filter-item="event"
+              data-event-type={ev.type}
+              data-polish={ev.polishTrace ? "1" : "0"}
+            >
+              <div class="event-year">{ev.year}</div>
+              <div class="event-rail" aria-hidden="true">
+                <span class="event-dot" />
+              </div>
+              <div class="event-content">
+                <div class="event-badges">
+                  <span class={`event-badge event-badge--${ev.type}`}>
+                    {ev.type === "failure"
+                      ? "Kryzys i lekcja"
+                      : ev.type === "success"
+                        ? "Przełom"
+                        : "Przesilenie"}
+                  </span>
+                  {ev.polishTrace && (
+                    <span class="event-badge event-badge--polish">Polski ślad</span>
+                  )}
+                </div>
+                <EventHeadingTag class="event-title">
+                  {bindPolishOrphans(ev.title)}
+                </EventHeadingTag>
+                <p class="event-desc">{bindPolishOrphans(ev.description)}</p>
+                {ev.relatedHref && ev.relatedLabel && (
+                  <a
+                    class="event-related-link"
+                    href={ev.relatedHref}
+                    target={ev.relatedHref.startsWith("http") ? "_blank" : undefined}
+                    rel={ev.relatedHref.startsWith("http") ? "noopener noreferrer" : undefined}
+                    data-eco-dest={ev.relatedHref}
+                  >
+                    <span>{bindPolishOrphans(ev.relatedLabel)}</span>
+                    <span aria-hidden="true">{ev.relatedHref.startsWith("http") ? "↗" : "→"}</span>
+                  </a>
+                )}
+              </div>
+            </article>
+          ))
+        }
+      </div>
+
+      <SubHeadingTag class="subsection-heading">
+        <span>Wynalazki i odkrycia ({epoch.inventions.length})</span>
+        <span class="subsection-heading__tag">Rozwiń kartę klawiaturą lub kliknięciem</span>
+      </SubHeadingTag>
+
+      <div class="inventions-grid">
+        {
+          epoch.inventions.map((inv, idx) => (
+            <details
+              class="invention-card"
+              id={`inv-${inv.id}`}
+              open={isSubpage && idx < 2}
+              data-filter-item="invention"
+              data-polish={inv.polishTrace ? "1" : "0"}
+              data-invention-id={inv.id}
+              data-epoch-id={epoch.id}
+            >
+              <summary class="invention-card__header">
+                <span class="invention-card__index">{String(idx + 1).padStart(2, "0")}</span>
+                <span class="invention-card__title-group">
+                  <span class="invention-card__name">{bindPolishOrphans(inv.name)}</span>
+                  {inv.polishTrace && (
+                    <span class="event-badge event-badge--polish">Polski ślad</span>
+                  )}
+                </span>
+                <span class="invention-card__toggle" aria-hidden="true">+</span>
+              </summary>
+              <div class="invention-card__body">
+                <div class="invention-card__date">{inv.date}</div>
+                <p class="invention-card__desc">{bindPolishOrphans(inv.desc)}</p>
+                <div class="invention-card__impact-box">
+                  <span class="invention-card__impact-label">Znaczenie cywilizacyjne</span>
+                  <p class="invention-card__impact">{bindPolishOrphans(inv.impact)}</p>
+                </div>
+              </div>
+            </details>
+          ))
+        }
+      </div>
+
+      {
+        (epoch.videos.length > 0 || epoch.crossLinks.length > 0) && (
+          <>
+            <SubHeadingTag class="subsection-heading">
+              <span>Filmy i powiązane ścieżki Świadka Dziejów</span>
+              <span class="subsection-heading__tag">Wideo · Eseje · Symulatory</span>
+            </SubHeadingTag>
+
+            {epoch.videos.length > 0 && (
+              <div class="media-grid">
+                {epoch.videos.map((vid) => (
+                  <YouTubeFacade video={vid} epochSlug={epoch.slug} />
+                ))}
+              </div>
+            )}
+
+            {epoch.crossLinks.length > 0 && (
+              <div class="crosslinks-grid">
+                {epoch.crossLinks.map((link) => (
+                  <a
+                    class="crosslink-card"
+                    href={link.href}
+                    target={link.external ? "_blank" : undefined}
+                    rel={link.external ? "noopener noreferrer" : undefined}
+                    data-eco-dest={link.href}
+                  >
+                    <span class="crosslink-card__badge">{link.badge}</span>
+                    <span class="crosslink-card__title">
+                      {bindPolishOrphans(link.title)} {link.external ? "↗" : "→"}
+                    </span>
+                  </a>
+                ))}
+              </div>
+            )}
+          </>
+        )
+      }
+
+      <div class="bibliography-box">
+        <SubHeadingTag class="bibliography-box__title">
+          Zweryfikowana bibliografia naukowa i źródła ({epoch.title})
+        </SubHeadingTag>
+        <ul class="bibliography-list">
+          {
+            epoch.bibliography.map((item) => (
+              <li>
+                {item.url ? (
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-source-link={epoch.slug}
+                  >
+                    {item.citation} ↗
+                  </a>
+                ) : (
+                  <span>{item.citation}</span>
+                )}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

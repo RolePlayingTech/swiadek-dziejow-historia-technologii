@@ -1,0 +1,136 @@
+---
+import { EPOCHS } from "../data/epochs";
+import { BASE_PATH, PORTAL_NAV_LINKS } from "../data/ecosystem";
+
+interface Props {
+  activeEpochSlug?: string;
+  isHub?: boolean;
+}
+
+const { activeEpochSlug, isHub = false } = Astro.props;
+---
+
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="https://swiadek-dziejow.pl/" data-eco-dest="portal_home">
+    <span class="brand-mark" aria-hidden="true">SD</span>
+    <span class="brand-name">Świadek Dziejów</span>
+  </a>
+
+  <nav class="nav-links" aria-label="Główna nawigacja ekosystemu">
+    {
+      PORTAL_NAV_LINKS.map((item) => (
+        <a
+          href={item.href}
+          class={item.cta ? "nav-cta" : undefined}
+          aria-current={item.current ? "page" : undefined}
+          target={item.external ? "_blank" : undefined}
+          rel={item.external ? "noopener noreferrer" : undefined}
+          data-yt-outbound={item.cta ? "channel" : undefined}
+          data-yt-loc={item.cta ? "header_nav" : undefined}
+          data-eco-dest={!item.cta && !item.current ? item.href : undefined}
+        >
+          {item.shortLabel ?? item.label}
+        </a>
+      ))
+    }
+  </nav>
+
+  <div class="header-actions">
+    <button
+      type="button"
+      class="epoch-jump-btn"
+      id="epochDrawerToggle"
+      aria-expanded="false"
+      aria-controls="epochDrawer"
+    >
+      <span>Epoki 01–10</span>
+      <span aria-hidden="true">▾</span>
+    </button>
+
+    <button
+      type="button"
+      class="nav-toggle"
+      id="navDrawerToggle"
+      aria-expanded="false"
+      aria-controls="navDrawer"
+      aria-label="Menu nawigacji"
+    >
+      <span>Menu</span>
+    </button>
+  </div>
+</header>
+
+<div
+  class="header-drawer"
+  id="epochDrawer"
+  role="region"
+  aria-label="Wybór epoki historii technologii"
+  hidden
+>
+  <div class="drawer-title">
+    {isHub ? "Skocz do epoki na osi czasu lub otwórz monografię" : "Przełącz monografię epoki (01–10)"}
+  </div>
+  <div class="drawer-epochs-grid">
+    {
+      EPOCHS.map((ep) => {
+        const href = isHub ? `#epoch-${ep.id}` : `${BASE_PATH}/${ep.slug}`;
+        const isCurrent = activeEpochSlug === ep.slug;
+        return (
+          <a
+            href={href}
+            class="drawer-epoch-link"
+            aria-current={isCurrent ? "page" : undefined}
+            data-epoch-jump={ep.id}
+          >
+            <span class="drawer-epoch-num">{ep.numLabel}</span>
+            <span class="drawer-epoch-meta">
+              <span class="drawer-epoch-name">{ep.title}</span>
+              <span class="drawer-epoch-range">{ep.yearRange}</span>
+            </span>
+          </a>
+        );
+      })
+    }
+  </div>
+</div>
+
+<nav
+  class="header-drawer"
+  id="navDrawer"
+  aria-label="Menu mobilne ekosystemu Świadek Dziejów"
+  hidden
+>
+  <div class="drawer-title">Ekosystem Świadek Dziejów</div>
+  <ul class="drawer-nav-list">
+    <li>
+      <a href="https://swiadek-dziejow.pl/" data-eco-dest="portal_home">
+        <span>← Strona główna Świadek Dziejów</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </li>
+    <li>
+      <a href={BASE_PATH} aria-current={isHub ? "page" : undefined}>
+        <span>Historia Technologii — oś główna</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </li>
+    {
+      PORTAL_NAV_LINKS.filter((item) => !item.current).map((item) => (
+        <li>
+          <a
+            href={item.href}
+            class={item.cta ? "is-cta" : undefined}
+            target={item.external ? "_blank" : undefined}
+            rel={item.external ? "noopener noreferrer" : undefined}
+            data-yt-outbound={item.cta ? "channel" : undefined}
+            data-yt-loc={item.cta ? "mobile_drawer" : undefined}
+            data-eco-dest={!item.cta ? item.href : undefined}
+          >
+            <span>{item.label}</span>
+            <span aria-hidden="true">{item.external ? "↗" : "→"}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>

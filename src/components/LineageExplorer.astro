@@ -1,0 +1,89 @@
+---
+import { LINEAGE_CHAINS } from "../data/lineage";
+import { BASE_PATH } from "../data/ecosystem";
+import { bindPolishOrphans } from "../lib/typography";
+---
+
+<section class="lineage-section" id="drzewo-zaleznosci" aria-labelledby="lineageTitle">
+  <div class="wrap">
+    <div class="section-heading-row">
+      <div>
+        <span class="section-kicker">Przyczynowość historyczna · Długie trwanie</span>
+        <h2 id="lineageTitle">Drzewo Zależności Wynalazków</h2>
+      </div>
+      <p style="max-width: 520px; color: var(--muted); font-size: 0.96rem;">
+        {
+          bindPolishOrphans(
+            "Żaden przełom nie rodzi się z niczego. Wybierz jedną z pięciu ścieżek technologicznych, aby prześledzić łańcuch odkryć łączących starożytność ze współczesnością."
+          )
+        }
+      </p>
+    </div>
+
+    <div class="lineage-tabs" role="tablist" aria-label="Ścieżki zależności wynalazków">
+      {
+        LINEAGE_CHAINS.map((chain, idx) => (
+          <button
+            type="button"
+            class="lineage-tab"
+            role="tab"
+            id={`lineage-tab-${chain.id}`}
+            aria-selected={idx === 0 ? "true" : "false"}
+            aria-controls={`lineage-panel-${chain.id}`}
+            tabindex={idx === 0 ? 0 : -1}
+            data-lineage-tab={chain.id}
+          >
+            {chain.kicker.replace(/^Ścieżka \d+ · /, "")}
+          </button>
+        ))
+      }
+    </div>
+
+    {
+      LINEAGE_CHAINS.map((chain, idx) => (
+        <div
+          class="lineage-panel"
+          role="tabpanel"
+          id={`lineage-panel-${chain.id}`}
+          aria-labelledby={`lineage-tab-${chain.id}`}
+          hidden={idx !== 0}
+          data-lineage-panel={chain.id}
+        >
+          <span class="section-kicker">{chain.kicker}</span>
+          <h3>{bindPolishOrphans(chain.title)}</h3>
+          <p class="lineage-panel__summary">{bindPolishOrphans(chain.summary)}</p>
+
+          <div class="lineage-chain">
+            {chain.steps.map((step, sIdx) => (
+              <article class="lineage-node">
+                <div>
+                  <div class="lineage-node__step">
+                    <span>
+                      Etap {sIdx + 1}/{chain.steps.length} · Epoka {step.epochNum}
+                    </span>
+                    <span>{step.year}</span>
+                  </div>
+                  <h4 class="lineage-node__title">{bindPolishOrphans(step.title)}</h4>
+                  {step.polishTrace && (
+                    <div style="margin-bottom: 8px;">
+                      <span class="event-badge event-badge--polish">Polski ślad</span>
+                    </div>
+                  )}
+                  <p class="lineage-node__mech">{bindPolishOrphans(step.mechanism)}</p>
+                </div>
+                <div>
+                  <div class="lineage-node__unlocks">
+                    <strong>Odblokowuje:</strong> {bindPolishOrphans(step.unlocks)}
+                  </div>
+                  <a class="lineage-node__link" href={`${BASE_PATH}/${step.epochSlug}`}>
+                    Przejdź do Epoki {step.epochNum} →
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</section>

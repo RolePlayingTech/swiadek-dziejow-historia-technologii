@@ -1,0 +1,152 @@
+---
+import "../styles/global.css";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import { MUMRO_SCRIPT_SRC } from "../lib/analytics";
+import { SITE_ORIGIN } from "../data/ecosystem";
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  ogImagePath?: string;
+  ogImageAlt?: string;
+  ogType?: "website" | "article";
+  noindex?: boolean;
+  isHub?: boolean;
+  activeEpochSlug?: string;
+  preloadImage?: string;
+  jsonLdGraph?: Array<Record<string, unknown>>;
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  ogImagePath = "/historia-technologii/og-historia-technologii.jpg",
+  ogImageAlt = "Historia Technologii — interaktywna oś czasu i monografie epok projektu Świadek Dziejów",
+  ogType = "website",
+  noindex = false,
+  isHub = false,
+  activeEpochSlug,
+  preloadImage,
+  jsonLdGraph = [],
+} = Astro.props;
+
+const canonicalUrl = canonicalPath ? `${SITE_ORIGIN}${canonicalPath}` : undefined;
+const ogImageUrl = ogImagePath.startsWith("http") ? ogImagePath : `${SITE_ORIGIN}${ogImagePath}`;
+
+const baseGraph: Array<Record<string, unknown>> = [
+  {
+    "@type": "Organization",
+    "@id": "https://swiadek-dziejow.pl/#organization",
+    name: "Świadek Dziejów",
+    url: "https://swiadek-dziejow.pl/",
+    logo: {
+      "@type": "ImageObject",
+      url: "https://swiadek-dziejow.pl/historia-technologii/og-historia-technologii.jpg",
+    },
+    sameAs: [
+      "https://www.youtube.com/@swiadek_dziejow",
+      "https://www.instagram.com/swiadek_dziejow/",
+      "https://www.facebook.com/profile.php?id=61588448017737",
+    ],
+  },
+  {
+    "@type": "WebSite",
+    "@id": "https://swiadek-dziejow.pl/#website",
+    name: "Świadek Dziejów",
+    url: "https://swiadek-dziejow.pl/",
+    inLanguage: "pl-PL",
+    publisher: { "@id": "https://swiadek-dziejow.pl/#organization" },
+  },
+  ...jsonLdGraph,
+];
+---
+
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#08070a" />
+    <meta
+      name="robots"
+      content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large"}
+    />
+    <meta name="author" content="Grzegorz Stuczyński / Świadek Dziejów" />
+
+    {!noindex && canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+
+    <link
+      rel="preload"
+      href="/historia-technologii/fonts/fraunces-normal-pl.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="/historia-technologii/fonts/inter-normal-pl.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
+
+    <link rel="icon" href="/historia-technologii/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/historia-technologii/favicon.ico" sizes="any" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Świadek Dziejów — artykuły historyczne"
+      href="/artykuly-historyczne/feed.xml"
+    />
+
+    {
+      !noindex && (
+        <>
+          <meta property="og:type" content={ogType} />
+          <meta property="og:site_name" content="Świadek Dziejów" />
+          <meta property="og:locale" content="pl_PL" />
+          <meta property="og:title" content={title} />
+          <meta property="og:description" content={description} />
+          {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
+          <meta property="og:image" content={ogImageUrl} />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+          <meta property="og:image:alt" content={ogImageAlt} />
+
+          <meta name="twitter:card" content="summary_large_image" />
+          <meta name="twitter:title" content={title} />
+          <meta name="twitter:description" content={description} />
+          <meta name="twitter:image" content={ogImageUrl} />
+
+          <script
+            type="application/ld+json"
+            set:html={JSON.stringify({ "@context": "https://schema.org", "@graph": baseGraph })}
+          />
+          <script is:inline async src={MUMRO_SCRIPT_SRC}></script>
+        </>
+      )
+    }
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
+    <div class="scroll-progress" aria-hidden="true">
+      <span class="scroll-progress__bar" id="scrollProgressBar"></span>
+    </div>
+
+    <SiteHeader activeEpochSlug={activeEpochSlug} isHub={isHub} />
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <SiteFooter />
+
+    <script src="../scripts/client.ts"></script>
+  </body>
+</html>
