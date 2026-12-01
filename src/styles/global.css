@@ -1496,6 +1496,16 @@ select:focus-visible {
 .faq-section {
   padding: 72px 0;
   border-bottom: 1px solid var(--line-strong);
+  scroll-margin-top: 88px;
+}
+
+.epochs-stream {
+  position: relative;
+}
+
+.epoch {
+  border-bottom: 1px solid var(--line-strong);
+  scroll-margin-top: 148px;
 }
 
 .lineage-tabs {
