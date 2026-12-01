@@ -189,58 +189,60 @@ const introQuote = INTERSTITIAL_QUOTES.find((q) => q.afterEpochIndex === 0);
     )
   }
 
-  <div class="filter-toolbar" role="region" aria-label="Filtrowanie wydarzeń i wynalazków">
-    <div class="wrap filter-toolbar__inner">
-      <div class="filter-pills" role="group" aria-label="Kategoria wydarzeń">
-        <button type="button" class="filter-pill" data-filter-mode="all" aria-pressed="true">
-          Wszystkie ({TOTAL_EVENTS_COUNT} wydarzeń · {TOTAL_INVENTIONS_COUNT} wynalazków)
-        </button>
-        <button type="button" class="filter-pill" data-filter-mode="polish" aria-pressed="false">
-          Polski ślad ({TOTAL_POLISH_TRACES_COUNT})
-        </button>
-        <button type="button" class="filter-pill" data-filter-mode="success" aria-pressed="false">
-          Przełomy
-        </button>
-        <button type="button" class="filter-pill" data-filter-mode="failure" aria-pressed="false">
-          Kryzysy i lekcje
-        </button>
-      </div>
+  <div class="epochs-stream">
+    <div class="filter-toolbar" role="region" aria-label="Filtrowanie wydarzeń i wynalazków">
+      <div class="wrap filter-toolbar__inner">
+        <div class="filter-pills" role="group" aria-label="Kategoria wydarzeń">
+          <button type="button" class="filter-pill" data-filter-mode="all" aria-pressed="true">
+            Wszystkie ({TOTAL_EVENTS_COUNT} wydarzeń · {TOTAL_INVENTIONS_COUNT} wynalazków)
+          </button>
+          <button type="button" class="filter-pill" data-filter-mode="polish" aria-pressed="false">
+            Polski ślad ({TOTAL_POLISH_TRACES_COUNT})
+          </button>
+          <button type="button" class="filter-pill" data-filter-mode="success" aria-pressed="false">
+            Przełomy
+          </button>
+          <button type="button" class="filter-pill" data-filter-mode="failure" aria-pressed="false">
+            Kryzysy i lekcje
+          </button>
+        </div>
 
-      <div class="filter-search-wrap">
-        <label class="sr-only" for="timelineSearchInput">Szukaj wynalazku, postaci lub daty</label>
-        <input
-          type="search"
-          id="timelineSearchInput"
-          class="filter-search"
-          placeholder="Szukaj (np. Enigma, Czochralski, druk, mRNA)…"
-          autocomplete="off"
-        />
-      </div>
+        <div class="filter-search-wrap">
+          <label class="sr-only" for="timelineSearchInput">Szukaj wynalazku, postaci lub daty</label>
+          <input
+            type="search"
+            id="timelineSearchInput"
+            class="filter-search"
+            placeholder="Szukaj (np. Enigma, Czochralski, druk, mRNA)…"
+            autocomplete="off"
+          />
+        </div>
 
-      <span class="filter-status" id="filterStatusLive" aria-live="polite"></span>
+        <span class="filter-status" id="filterStatusLive" aria-live="polite"></span>
+      </div>
     </div>
-  </div>
 
-  {
-    EPOCHS.map((ep) => {
-      const afterQuote = INTERSTITIAL_QUOTES.find((q) => q.afterEpochIndex === ep.index);
-      return (
-        <>
-          <EpochSection epoch={ep} isSubpage={false} />
-          {afterQuote && (
-            <div class="interstitial-quote">
-              <div class="wrap">
-                <blockquote>
-                  <p>„{bindPolishOrphans(afterQuote.text)}”</p>
-                  <cite>— {afterQuote.cite}</cite>
-                </blockquote>
+    {
+      EPOCHS.map((ep) => {
+        const afterQuote = INTERSTITIAL_QUOTES.find((q) => q.afterEpochIndex === ep.index);
+        return (
+          <>
+            <EpochSection epoch={ep} isSubpage={false} />
+            {afterQuote && (
+              <div class="interstitial-quote">
+                <div class="wrap">
+                  <blockquote>
+                    <p>„{bindPolishOrphans(afterQuote.text)}”</p>
+                    <cite>— {afterQuote.cite}</cite>
+                  </blockquote>
+                </div>
               </div>
-            </div>
-          )}
-        </>
-      );
-    })
-  }
+            )}
+          </>
+        );
+      })
+    }
+  </div>
 
   <LineageExplorer />
   <HistoryQuiz />
