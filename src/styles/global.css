@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Świadek Dziejów — Historia Technologii (Clean-Room Static SSG)
+   Świadek Dziejów – Historia Technologii (Clean-Room Static SSG)
    Paleta redakcyjna spójna z portalem swiadek-dziejow.pl · Kontrast WCAG 2.1 AA/AAA
    ========================================================================== */
 
@@ -421,7 +421,7 @@ select:focus-visible {
 }
 
 /* ==========================================================================
-   Sekcja Hero (Hub główny — natychmiastowy render bez blokującego preloadera)
+   Sekcja Hero (Hub główny – natychmiastowy render bez blokującego preloadera)
    ========================================================================== */
 
 .hub-hero {
@@ -793,7 +793,7 @@ select:focus-visible {
 }
 
 /* ==========================================================================
-   Sekcja Epoki (.epoch) — wspólna dla Huba i 10 podstron pogłębionych
+   Sekcja Epoki (.epoch) – wspólna dla Huba i 10 podstron pogłębionych
    ========================================================================== */
 
 .epoch {
@@ -1194,7 +1194,7 @@ select:focus-visible {
 }
 
 /* ==========================================================================
-   Karty wynalazków — 100% SSR <details>/<summary> (indeksowalne i dostępne z klawiatury)
+   Karty wynalazków – 100% SSR <details>/<summary> (indeksowalne i dostępne z klawiatury)
    ========================================================================== */
 
 .inventions-grid {

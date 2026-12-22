@@ -17,10 +17,9 @@ import {
 } from "../data/ecosystem";
 import { bindPolishOrphans } from "../lib/typography";
 
-const pageTitle =
-  "Historia Technologii — Od kamiennego topora do sztucznej inteligencji | Świadek Dziejów";
+const pageTitle = "Historia Technologii – 10 epok wynalazków | Świadek Dziejów";
 const pageDescription =
-  "Interaktywna oś czasu i 10 monografii epok historii techniki (3,3 mln p.n.e. – XXI w.): ponad 65 wynalazków, przełomy, kryzysy i polski wkład w naukę światową.";
+  "Interaktywna oś czasu i 10 monografii historii techniki (3,3 mln p.n.e.–XXI w.): ponad 65 wynalazków, przełomy, kryzysy i polski wkład w naukę światową.";
 
 const hubJsonLd: Array<Record<string, unknown>> = [
   {
@@ -42,7 +41,7 @@ const hubJsonLd: Array<Record<string, unknown>> = [
   {
     "@type": "LearningResource",
     "@id": `${SITE_ORIGIN}${BASE_PATH}#resource`,
-    name: "Historia Technologii — Oś czasu, Drzewo Zależności i Quiz Inżyniera Dziejów",
+    name: "Historia Technologii – Oś czasu, Drzewo Zależności i Quiz Inżyniera Dziejów",
     url: `${SITE_ORIGIN}${BASE_PATH}`,
     inLanguage: "pl-PL",
     learningResourceType: ["Interactive Timeline", "Educational Article Series", "Quiz"],
@@ -117,12 +116,12 @@ const introQuote = INTERSTITIAL_QUOTES.find((q) => q.afterEpochIndex === 0);
             src="/historia-technologii/images/epochs/stone.webp"
             width="640"
             height="640"
-            alt="Obróbka krzemienia przy ognisku jaskiniowym — symboliczny początek 3,3 mln lat dziejów techniki"
+            alt="Obróbka krzemienia przy ognisku jaskiniowym – symboliczny początek 3,3 mln lat dziejów techniki"
             fetchpriority="high"
             decoding="async"
           />
           <div class="hub-hero__visual-caption">
-            Od łupanego kamienia po krzem monokrystaliczny — ciągłość ludzkiego warsztatu
+            Od łupanego kamienia po krzem monokrystaliczny – ciągłość ludzkiego warsztatu
           </div>
         </div>
       </div>
@@ -182,7 +181,7 @@ const introQuote = INTERSTITIAL_QUOTES.find((q) => q.afterEpochIndex === 0);
         <div class="wrap">
           <blockquote>
             <p>„{bindPolishOrphans(introQuote.text)}”</p>
-            <cite>— {introQuote.cite}</cite>
+            <cite>– {introQuote.cite}</cite>
           </blockquote>
         </div>
       </div>
@@ -233,7 +232,7 @@ const introQuote = INTERSTITIAL_QUOTES.find((q) => q.afterEpochIndex === 0);
                 <div class="wrap">
                   <blockquote>
                     <p>„{bindPolishOrphans(afterQuote.text)}”</p>
-                    <cite>— {afterQuote.cite}</cite>
+                    <cite>– {afterQuote.cite}</cite>
                   </blockquote>
                 </div>
               </div>

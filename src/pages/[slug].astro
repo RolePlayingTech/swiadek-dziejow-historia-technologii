@@ -45,12 +45,12 @@ const epochJsonLd: Array<Record<string, unknown>> = [
   {
     "@type": "Article",
     "@id": `${fullUrl}#article`,
-    headline: `${epoch.title} (${epoch.yearRange}) — Epoka ${epoch.numLabel} Historii Technologii`,
+    headline: `${epoch.title} (${epoch.yearRange}) – Epoka ${epoch.numLabel} Historii Technologii`,
     description: epoch.seoDescription,
     url: fullUrl,
     inLanguage: "pl-PL",
     datePublished: "2026-03-26",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-22",
     image: `${SITE_ORIGIN}${epoch.ogImage}`,
     author: {
       "@type": "Person",
@@ -121,7 +121,7 @@ const epochJsonLd: Array<Record<string, unknown>> = [
   description={epoch.seoDescription}
   canonicalPath={canonicalPath}
   ogImagePath={epoch.ogImage}
-  ogImageAlt={`${epoch.title} (${epoch.yearRange}) — Historia Technologii | Świadek Dziejów`}
+  ogImageAlt={`${epoch.title} (${epoch.yearRange}) – Historia Technologii | Świadek Dziejów`}
   ogType="article"
   isHub={false}
   activeEpochSlug={epoch.slug}

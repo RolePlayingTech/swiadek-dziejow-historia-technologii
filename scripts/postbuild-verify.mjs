@@ -59,6 +59,7 @@ for (const id of EPOCH_IDS) {
 }
 for (const token of [
   "https://swiadek-dziejow.pl/historia-technologii",
+  "https://swiadek-dziejow.pl/assets/hero_bg-social.jpg",
   "wa_DRu7oiXMoXiW117JsnANN4fb",
   "CollectionPage",
   "Marian Rejewski",
@@ -72,6 +73,54 @@ for (const token of [
     console.error(`[postbuild-verify] Hub HTML missing required token: ${token}`);
     process.exit(1);
   }
+}
+
+// Verify SEO lengths, Polish en-dashes, Organization logo and factual invariants across all 12 built HTML files
+const ALL_HTML_FILES = ["index.html", "404.html", ...SLUGS.map((s) => `${s}.html`)];
+for (const rel of ALL_HTML_FILES) {
+  const html = fs.readFileSync(path.join(DIST, rel), "utf8");
+  const titleMatch = html.match(/<title>([^<]+)<\/title>/i);
+  if (!titleMatch) {
+    console.error(`[postbuild-verify] Missing <title> in dist/${rel}`);
+    process.exit(1);
+  }
+  const titleText = titleMatch[1].trim();
+  if (titleText.length > 65) {
+    console.error(
+      `[postbuild-verify] <title> too long (${titleText.length} > 65) in dist/${rel}: "${titleText}"`
+    );
+    process.exit(1);
+  }
+
+  const descMatch = html.match(/<meta\s+name="description"\s+content="([^"]+)"/i);
+  if (!descMatch) {
+    console.error(`[postbuild-verify] Missing meta description in dist/${rel}`);
+    process.exit(1);
+  }
+  const descText = descMatch[1].trim();
+  if (descText.length > 160) {
+    console.error(
+      `[postbuild-verify] Meta description too long (${descText.length} > 160) in dist/${rel}: "${descText}"`
+    );
+    process.exit(1);
+  }
+
+  if (html.includes("\u2014")) {
+    console.error(`[postbuild-verify] Found disallowed em-dash (\u2014) in dist/${rel}`);
+    process.exit(1);
+  }
+  for (const forbidden of ["stutonowe", "Brzezinski", "Staniewski", " płk. Gwido Langera", " płk.\u00A0Gwido Langera"]) {
+    if (html.includes(forbidden)) {
+      console.error(`[postbuild-verify] Found forbidden factual regression "${forbidden}" in dist/${rel}`);
+      process.exit(1);
+    }
+  }
+}
+
+const medievalHtml = fs.readFileSync(path.join(DIST, "sredniowiecze-i-renesans.html"), "utf8");
+if (!medievalHtml.includes("/artykuly-historyczne/jan-gutenberg-rewolucja-druku-ruchoma-czcionka-europa")) {
+  console.error("[postbuild-verify] sredniowiecze-i-renesans.html missing verified Gutenberg CMS article link");
+  process.exit(1);
 }
 
 // Verify 404.html contract

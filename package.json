@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Historia Technologii (3,3 mln lat p.n.e. – XXI w.) — statyczna aplikacja edukacyjna ekosystemu Świadek Dziejów",
+  "description": "Historia Technologii (3,3 mln lat p.n.e. – XXI w.) – statyczna aplikacja edukacyjna ekosystemu Świadek Dziejów",
   "scripts": {
     "dev": "astro dev --port 4303",
     "build": "astro build && node scripts/postbuild-verify.mjs",
@@ -16,15 +16,17 @@
     "test:e2e": "./node_modules/.bin/playwright test",
     "export:portal": "node scripts/build-portal-export.mjs"
   },
-  "dependencies": {
-    "astro": "^5.7.0"
-  },
+  "dependencies": {},
   "devDependencies": {
     "@axe-core/playwright": "^4.10.2",
     "@playwright/test": "^1.52.0",
     "@types/node": "^20.17.0",
-    "sharp": "^0.34.5",
+    "astro": "^5.7.0",
+    "sharp": "^0.35.6",
     "typescript": "^5.8.2"
+  },
+  "overrides": {
+    "sharp": "^0.35.6"
   },
   "engines": {
     "node": ">=20"
