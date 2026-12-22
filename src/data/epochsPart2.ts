@@ -10,24 +10,24 @@ export const EPOCHS_PART_2: EpochData[] = [
     shortTitle: "Atom i Kosmos",
     yearRange: "1916 – 1970",
     subtitle: "Od monokryształów Czochralskiego i złamania Enigmy po rozszczepienie jądra, tranzystor i Księżyc",
-    seoTitle: "Era Atomowa i Kosmiczna (1916–1970) — Enigma Rejewskiego, Czochralski, tranzystor i Apollo 11 | Świadek Dziejów",
+    seoTitle: "Era Atomowa i Kosmiczna – Enigma, Apollo 11 | Świadek Dziejów",
     seoDescription:
-      "Metoda Czochralskiego (1916), penicylina, złamanie Enigmy przez Rejewskiego, Różyckiego i Zygalskiego (1932–1939), Projekt Manhattan, tranzystor, DNA, Sputnik i Apollo 11.",
+      "Metoda Czochralskiego (1916), penicylina, złamanie Enigmy przez Polaków (1932–1939), Projekt Manhattan, tranzystor, DNA, Sputnik i misja Apollo 11.",
     ambientEffect: "electric",
     imageWebp: "/historia-technologii/images/epochs/atomic.webp",
     imageAlt: "Laboratorium i instalacja badawcza epoki atomowej oraz wyścigu kosmicznego połowy XX wieku",
     ogImage: "/historia-technologii/images/og/era-atomowa-i-kosmiczna.jpg",
     description:
-      "XX wiek nadał technice wymiar planetarny i egzystencjalny: ci sami fizycy, matematycy i chemicy dali ludzkości antybiotyki, podstawy kryptologii komputerowej, kryształy półprzewodnikowe i lot na Księżyc — ale też głowice termojądrowe zdolne unicestwić cywilizację w pół godziny.",
+      "XX wiek nadał technice wymiar planetarny i egzystencjalny: ci sami fizycy, matematycy i chemicy dali ludzkości antybiotyki, podstawy kryptologii komputerowej, kryształy półprzewodnikowe i lot na Księżyc – ale też głowice termojądrowe zdolne unicestwić cywilizację w pół godziny.",
     pullQuote: {
       text: "Zanim w Bletchley Park ruszyły brytyjskie bomby elektromechaniczne, w grudniu 1932 roku w Warszawie Marian Rejewski przekształcił kryptoanalizę z rzemiosła lingwistów w czystą algebrę permutacji.",
       attribution: "Przełom kryptologiczny XX wieku",
     },
     content: [
       "U samego progu tej epoki, w sierpniu 1916 roku w laboratorium koncernu AEG w Berlinie, polski chemik i metalurg Jan Czochralski odkrył metodę wyciągania pojedynczych monokryształów z roztopionego tygla. Dekady później, gdy fizycy ciała stałego poszukiwali idealnie czystego krzemu dla elektroniki półprzewodnikowej, właśnie metoda Czochralskiego stała się przemysłowym fundamentem każdego tranzystora planarnego i mikroprocesora na Ziemi.",
-      "Drugi, długo przemilczany w zachodniej literaturze przełom dokonał się w polskim Biurze Szyfrów Sztabu Głównego WP. W grudniu 1932 roku poznańscy matematycy Marian Rejewski, Jerzy Różycki i Henryk Zygalski — stosując teorię grup permutacji zamiast tradycyjnych metod językowych — złamali uznawany za nieczytelny szyfr niemieckiej maszyny wirnikowej Enigma. Skonstruowali polskie repliki Enigmy, cyklometr, płachty Zygalskiego oraz zmechanizowaną „bombę kryptologiczną” (1938), a 25–26 lipca 1939 roku w ośrodku w Pyrach pod Warszawą przekazali swoją dokumentację i repliki sojusznikom brytyjskim i francuskim. Na tym fundamencie Alan Turing i Gordon Welchman rozwinęli w Bletchley Park brytyjską Bombe, podczas gdy sam Turing (autor koncepcji uniwersalnej maszyny obliczeniowej z 1936 r. i testu inteligencji maszyn z 1950 r.) po wojnie padł ofiarą okrutnego prześladowania prawnego za orientację homoseksualną.",
-      "II wojna światowa sprzęgła badania podstawowe z machiną militarną na niespotykaną dotąd skalę. Amerykański Projekt Manhattan (1942–1945), zatrudniający ponad 125 000 ludzi pod kierunkiem naukowym J. Roberta Oppenheimera (z kluczowym wkładem polskiego matematyka Stanisława Ulama w późniejszy projekt broni termojądrowej Teller–Ulam oraz metody Monte Carlo), doprowadził do próbnej eksplozji Trinity (16 VII 1945) oraz zrzucenia bomb atomowych na Hiroszimę i Nagasaki. Następstwem zimnowojennych prób jądrowych — jak skażenie Atolu Bikini podczas operacji Crossroads i Castle Bravo — stała się doktryna wzajemnego gwarantowanego zniszczenia (MAD), choć kontrolowana reakcja łańcuchowa dała też energetykę jądrową.",
-      "Medycyna tej samej epoki ocaliła setki milionów istnień: po odkryciu penicyliny przez Alexandra Fleminga w 1928 r. zespół Howarda Floreya i Ernsta Chaina uruchomił w latach 1941–1944 jej przemysłową fermentację głębinową (w Polsce technologię tę wdrażał po wojnie m.in. współtwórca Tarchomińskich Zakładów Farmaceutycznych). Z kolei w 1953 r. w Cambridge Francis Crick i James Watson — opierając się w decydującym stopniu na dyfrakcyjnej fotografii rentgenowskiej „Photo 51” wykonanej przez Rosalind Franklin i Raymonda Goslinga — opisali strukturę podwójnej helisy DNA.",
+      "Drugi, długo przemilczany w zachodniej literaturze przełom dokonał się w polskim Biurze Szyfrów Sztabu Głównego WP. W grudniu 1932 roku poznańscy matematycy Marian Rejewski, Jerzy Różycki i Henryk Zygalski – stosując teorię grup permutacji zamiast tradycyjnych metod językowych – złamali uznawany za nieczytelny szyfr niemieckiej maszyny wirnikowej Enigma. Skonstruowali polskie repliki Enigmy, cyklometr, płachty Zygalskiego oraz zmechanizowaną „bombę kryptologiczną” (1938), a 25–26 lipca 1939 roku w ośrodku w Pyrach pod Warszawą przekazali swoją dokumentację i repliki sojusznikom brytyjskim i francuskim. Na tym fundamencie Alan Turing i Gordon Welchman rozwinęli w Bletchley Park brytyjską Bombe, podczas gdy sam Turing (autor koncepcji uniwersalnej maszyny obliczeniowej z 1936 r. i testu inteligencji maszyn z 1950 r.) po wojnie padł ofiarą okrutnego prześladowania prawnego za orientację homoseksualną.",
+      "II wojna światowa sprzęgła badania podstawowe z machiną militarną na niespotykaną dotąd skalę. Amerykański Projekt Manhattan (1942–1945), zatrudniający ponad 125 000 ludzi pod kierunkiem naukowym J. Roberta Oppenheimera (z kluczowym wkładem polskiego matematyka Stanisława Ulama w późniejszy projekt broni termojądrowej Teller–Ulam oraz metody Monte Carlo), doprowadził do próbnej eksplozji Trinity (16 VII 1945) oraz zrzucenia bomb atomowych na Hiroszimę i Nagasaki. Następstwem zimnowojennych prób jądrowych – jak skażenie Atolu Bikini podczas operacji Crossroads i Castle Bravo – stała się doktryna wzajemnego gwarantowanego zniszczenia (MAD), choć kontrolowana reakcja łańcuchowa dała też energetykę jądrową.",
+      "Medycyna tej samej epoki ocaliła setki milionów istnień: po odkryciu penicyliny przez Alexandra Fleminga w 1928 r. zespół Howarda Floreya i Ernsta Chaina uruchomił w latach 1941–1944 jej przemysłową fermentację głębinową (w Polsce przemysłową produkcję penicyliny uruchomiono w latach 1948–1949 w założonych w 1823 r. Tarchomińskich Zakładach Farmaceutycznych, m.in. z udziałem mikrobiologów Włodzimierza Kuryłowicza i Tadeusza Korzybskiego). Z kolei w 1953 r. w Cambridge Francis Crick i James Watson – opierając się w decydującym stopniu na dyfrakcyjnej fotografii rentgenowskiej „Photo 51” wykonanej przez Rosalind Franklin i Raymonda Goslinga – opisali strukturę podwójnej helisy DNA.",
       "Najcichsza, a zarazem najtrwalsza rewolucja zaszła w grudniu 1947 roku w laboratoriach Bell Labs, gdzie John Bardeen, Walter Brattain i William Shockley zaprezentowali pierwszy tranzystor ostrzowy z germanu. Zastępując żarzące się, kruche lampy próżniowe miniaturowym przełącznikiem półprzewodnikowym (i układem scalonym Jacka Kilby’ego oraz Roberta Noyce’a z lat 1958–1959), otworzyli drogę do miniaturyzacji komputerów.",
       "Zimnowojenna rywalizacja mocarstw przeniosła ten potencjał poza atmosferę ziemską: od radzieckiego Sputnika 1 (4 X 1957) i orbitalnego lotu Jurija Gagarina (12 IV 1961) aż po 20 lipca 1969 roku, gdy komputer pokładowy AGC o pamięci 72 kilobajtów bezpiecznie posadził lądownik misji Apollo 11 z Neilem Armstrongiem i Buzzem Aldrinem na Morzu Spokoju.",
     ],
@@ -37,7 +37,7 @@ export const EPOCHS_PART_2: EpochData[] = [
         sortYear: 1916,
         title: "Jan Czochralski odkrywa metodę wyciągania monokryształów",
         description:
-          "Polski chemik opracowuje proces kontrolowanej krystalizacji z roztopu — dziś podstawową metodę wytwarzania wafli krzemowych dla światowego przemysłu półprzewodników.",
+          "Polski chemik opracowuje proces kontrolowanej krystalizacji z roztopu – dziś podstawową metodę wytwarzania wafli krzemowych dla światowego przemysłu półprzewodników.",
         type: "success",
         polishTrace: true,
       },
@@ -157,7 +157,7 @@ export const EPOCHS_PART_2: EpochData[] = [
         id: "rakiety-i-satelity",
         name: "Rakiety nośne i satelity okołoziemskie",
         date: "1957–1969",
-        desc: "Od teoretycznych równań Konstantina Ciołkowskiego (syna polskiego zesłańca Edwarda Ciołkowskiego) i Kazimierza Siemienowicza (wielostopniowe rakiety w Artis Magnae Artilleriae z 1650 r.), przez mroczną genezę pocisków V-2 budowanych pracą więźniów obozu Mittelbau-Dora, aż po radziecką rakietę R-7 Siergieja Korolowa i amerykańskiego Saturna V (w programie Apollo pracowali m.in. polscy inżynierowie Mieczysław Bekker — twórca kół i napędu pojazdu księżycowego LRV — oraz Werner R. Brzezinski i Stanley Staniewski).",
+        desc: "Od teoretycznych równań Konstantina Ciołkowskiego (syna polskiego zesłańca Edwarda Ciołkowskiego) i Kazimierza Siemienowicza (wielostopniowe rakiety w Artis Magnae Artilleriae z 1650 r.), przez mroczną genezę pocisków V-2 budowanych pracą więźniów obozu Mittelbau-Dora, aż po radziecką rakietę R-7 Siergieja Korolowa i amerykańskiego Saturna V (w programie Apollo pracowali m.in. polscy inżynierowie Mieczysław Bekker – twórca kół i układu jezdnego pojazdu księżycowego LRV – a także Werner Ryszard Kirchner, współtwórca paliwa modułu księżycowego LM, oraz Stanley Stanwyck-Stankiewicz, odpowiedzialny za systemy podtrzymywania życia).",
         impact:
           "Dało współczesnemu światu nawigację satelitarną (GPS/Galileo), globalną meteorologię, obserwację klimatu i łączność satelitarną.",
         polishTrace: true,
@@ -175,7 +175,7 @@ export const EPOCHS_PART_2: EpochData[] = [
       {
         id: "enigma-historiography",
         badge: "Przypis redakcji Świadka Dziejów · Prawdziwa chronologia złamania Enigmy",
-        body: "W anglosaskiej kulturze popularnej złamanie Enigmy bywa niesłusznie przypisywane wyłącznie zespołowi Alana Turinga z lat 1940–1942. W rzeczywistości brytyjscy i francuscy kryptolodzy bezskutecznie zmagali się z wojskową Enigmą aż do konferencji w Pyrach pod Warszawą (25–26 VII 1939), gdzie Marian Rejewski, Jerzy Różycki i Henryk Zygalski pod kierunkiem płk. Gwido Langera i mjr. Maksymiliana Ciężkiego przekazali sojusznikom gotowe polskie repliki maszyny oraz dokumentację metod matematycznych wypracowanych od grudnia 1932 r. Jak przyznał szef matematyków z Bletchley Park Gordon Welchman, bez polskiego daru z Pyr brytyjskie prace utknęłyby na wiele krytycznych miesięcy wojny.",
+        body: "W anglosaskiej kulturze popularnej złamanie Enigmy bywa niesłusznie przypisywane wyłącznie zespołowi Alana Turinga z lat 1940–1942. W rzeczywistości brytyjscy i francuscy kryptolodzy bezskutecznie zmagali się z wojskową Enigmą aż do konferencji w Pyrach pod Warszawą (25–26 VII 1939), gdzie Marian Rejewski, Jerzy Różycki i Henryk Zygalski pod kierunkiem ppłk. Gwido Langera i mjr. Maksymiliana Ciężkiego przekazali sojusznikom gotowe polskie repliki maszyny oraz dokumentację metod matematycznych wypracowanych od grudnia 1932 r. Jak przyznał szef matematyków z Bletchley Park Gordon Welchman, bez polskiego daru z Pyr brytyjskie prace utknęłyby na wiele krytycznych miesięcy wojny.",
         sources: "M. Rejewski, Wspomnienia z mej pracy w Biurze Szyfrów Oddziału II Sztabu Głównego w latach 1930–1945 (2011); W. Kozaczuk, W kręgu Enigmy (1979); D. Kahn, Seizing the Enigma (1991).",
       },
     ],
@@ -196,7 +196,7 @@ export const EPOCHS_PART_2: EpochData[] = [
     videos: [
       {
         youtubeId: "DEkShMN4F-A",
-        title: "Historia o złamaniu Enigmy — genialni polscy matematycy! | Świadek Dziejów",
+        title: "Historia o złamaniu Enigmy – genialni polscy matematycy! | Świadek Dziejów",
         caption: "Film dokumentalny Świadka Dziejów: jak Marian Rejewski, Jerzy Różycki i Henryk Zygalski złamali niemiecki szyfr przed wybuchem wojny.",
       },
       {
@@ -216,7 +216,7 @@ export const EPOCHS_PART_2: EpochData[] = [
       },
       {
         href: "/historia-polski/enigma/",
-        title: "Polscy kryptolodzy i II wojna światowa — Rozdział Historii Polski",
+        title: "Polscy kryptolodzy i II wojna światowa – Rozdział Historii Polski",
         kind: "chapter",
         badge: "Historia Polski",
       },
@@ -230,7 +230,7 @@ export const EPOCHS_PART_2: EpochData[] = [
     ],
     faq: [
       {
-        question: "Kto naprawdę złamał szyfr Enigmy — Polacy czy Alan Turing?",
+        question: "Kto naprawdę złamał szyfr Enigmy – Polacy czy Alan Turing?",
         answer:
           "Pierwszego matematycznego złamania wojskowej Enigmy dokonali polscy kryptolodzy Marian Rejewski, Jerzy Różycki i Henryk Zygalski w grudniu 1932 r., budując repliki maszyny, płachty Zygalskiego i bomby kryptologiczne. Po przekazaniu polskich wyników Brytyjczykom w Pyrach w lipcu 1939 r. Alan Turing i Gordon Welchman zaprojektowali w Bletchley Park szybszą brytyjską Bombe zdolną łamać wojenne modyfikacje szyfru.",
       },
@@ -255,9 +255,9 @@ export const EPOCHS_PART_2: EpochData[] = [
     shortTitle: "Komputery",
     yearRange: "1970 – 1995",
     subtitle: "Mikroprocesor, komputer osobisty, interfejs graficzny i narodziny sieci WWW",
-    seoTitle: "Rewolucja Komputerowa (1970–1995) — Intel 4004, K-202 Karpińskiego, PC, GUI i WWW | Świadek Dziejów",
+    seoTitle: "Rewolucja Komputerowa – PC, K-202 i WWW | Świadek Dziejów",
     seoDescription:
-      "Od mikroprocesora Intel 4004 i polskiego minikomputera K-202 Jacka Karpińskiego (1971), przez Apple II, IBM PC i katastrofę Challengera, po narodziny World Wide Web i Linuksa.",
+      "Mikroprocesor Intel 4004, polski minikomputer K-202 Jacka Karpińskiego, Apple II, IBM PC, interfejs GUI, narodziny World Wide Web w CERN i jądro Linux.",
     ambientEffect: "neural",
     imageWebp: "/historia-technologii/images/epochs/computer.webp",
     imageAlt: "Wczesny komputer osobisty i układy scalone na płytce drukowanej z lat 70. i 80. XX wieku",
@@ -270,10 +270,10 @@ export const EPOCHS_PART_2: EpochData[] = [
     },
     content: [
       "W listopadzie 1971 roku zespół Federica Faggina, Teda Hoffa, Stanleya Mazora i Masatoshiego Shimy w firmie Intel zaprezentował układ 4004: 2300 tranzystorów umieszczonych na płytce krzemu o powierzchni 12 mm². Obserwacja sformułowana wcześniej przez Gordona Moore’a (1965, zrewidowana w 1975 r.), zgodnie z którą gęstość upakowania tranzystorów w układzie scalonym podwaja się w przybliżeniu co dwa lata, wyznaczała rytm postępu półprzewodnikowego przez następne pół wieku.",
-      "W tym samym okresie 1970–1971 w Warszawie genialny konstruktor i były żołnierz batalionu „Zośka” Jacek Karpiński zaprojektował modularny, 16-bitowy minikomputer K-202 oparty na układach scalonych średniej skali integracji. Dzięki nowatorskiemu adresowaniu stronicowemu K-202 obsługiwał aż do 8 megabajtów pamięci operacyjnej — wielokrotnie więcej niż porównywalne zachodnie minikomputery tamtych lat — lecz z przyczyn polityczno-biurokratycznych w PRL i reguł RWPG produkcję przerwano po wytworzeniu zaledwie trzydziestu egzemplarzy (równolegle wrocławskie zakłady Elwro seryjnie wytwarzały komputery serii Odra).",
-      "Druga połowa lat 70. i początek lat 80. przeniosły informatykę pod strzechy. Po zestawach Altair 8800 (1975) oraz komputerach domowych z 1977 roku (Apple II Steve’a Wozniaka i Steve’a Jobsa, Commodore PET, TRS-80) rynek zdefiniował wprowadzony w 1981 roku IBM PC z otwartą architekturą sprzętową i systemem MS-DOS firmy Microsoft. W 8-bitowej codzienności lat 80. — również w polskich domach i klubach komputerowych wyposażonych w ZX Spectrum, Atari XL/XE oraz Commodore 64 — wyrosło całe pokolenie programistów.",
+      "W tym samym okresie 1970–1971 w Warszawie genialny konstruktor i były żołnierz batalionu „Zośka” Jacek Karpiński zaprojektował modularny, 16-bitowy minikomputer K-202 oparty na układach scalonych średniej skali integracji. Dzięki nowatorskiemu adresowaniu stronicowemu K-202 obsługiwał aż do 8 megabajtów pamięci operacyjnej – wielokrotnie więcej niż porównywalne zachodnie minikomputery tamtych lat – lecz z przyczyn polityczno-biurokratycznych w PRL i reguł RWPG produkcję przerwano po wytworzeniu zaledwie trzydziestu egzemplarzy (równolegle wrocławskie zakłady Elwro seryjnie wytwarzały komputery serii Odra).",
+      "Druga połowa lat 70. i początek lat 80. przeniosły informatykę pod strzechy. Po zestawach Altair 8800 (1975) oraz komputerach domowych z 1977 roku (Apple II Steve’a Wozniaka i Steve’a Jobsa, Commodore PET, TRS-80) rynek zdefiniował wprowadzony w 1981 roku IBM PC z otwartą architekturą sprzętową i systemem MS-DOS firmy Microsoft. W 8-bitowej codzienności lat 80. – również w polskich domach i klubach komputerowych wyposażonych w ZX Spectrum, Atari XL/XE oraz Commodore 64 – wyrosło całe pokolenie programistów.",
       "Prawdziwa demokratyzacja obsługi nastąpiła wtedy, gdy koncepcje wypracowane w ośrodku badawczym Xerox PARC w Palo Alto (komputer Xerox Alto z 1973 r.: okna, ikony, mysz komputerowa wymyślona wcześniej przez Douglasa Engelbarta i drukarka laserowa) trafiły do masowych produktów: najpierw Apple Macintosh (1984), Amigi i Atari ST, a następnie systemów Microsoft Windows (szczególnie Windows 3.0 i Windows 95). Arkusze kalkulacyjne (od VisiCalc z 1979 r.) i edytory tekstu zrewolucjonizowały pracę biurową.",
-      "Dekada ta przyniosła także bolesną lekcję inżynierskiej pokory. 28 stycznia 1986 roku prom kosmiczny „Challenger” uległ zniszczeniu 73 sekundy po starcie wskutek utraty elastyczności gumowych uszczelek (O-ringów) rakiety pomocniczej na mrozie, a 26 kwietnia 1986 roku katastrofa reaktora RBMK-1000 w Czarnobylu obnażyła śmiertelne skutki połączenia wad konstrukcyjnych z kulturą tajemnicy i ignorowania ostrzeżeń inżynierów — co precyzyjnie przeanalizował m.in. fizyk Richard Feynman w raporcie Komisji Rogersa.",
+      "Dekada ta przyniosła także bolesną lekcję inżynierskiej pokory. 28 stycznia 1986 roku prom kosmiczny „Challenger” uległ zniszczeniu 73 sekundy po starcie wskutek utraty elastyczności gumowych uszczelek (O-ringów) rakiety pomocniczej na mrozie, a 26 kwietnia 1986 roku katastrofa reaktora RBMK-1000 w Czarnobylu obnażyła śmiertelne skutki połączenia wad konstrukcyjnych z kulturą tajemnicy i ignorowania ostrzeżeń inżynierów – co precyzyjnie przeanalizował m.in. fizyk Richard Feynman w raporcie Komisji Rogersa.",
       "Na przełomie lat 80. i 90. dwa otwarte projekty położyły fundament pod współczesną infrastrukturę cyfrową: w marcu 1989 roku Tim Berners-Lee przedstawił w genewskim CERN-ie propozycję hipertekstowego systemu World Wide Web (pierwszy serwer info.cern.ch ruszył w 1990/1991 r., a w sierpniu 1991 r. pierwsze łącze internetowe w Polsce zestawiono między Wydziałem Fizyki UW a Kopenhagą), natomiast jesienią 1991 roku student z Helsinek Linus Torvalds opublikował jądro systemu Linux, łącząc je z narzędziami projektu GNU Richarda Stallmana.",
     ],
     events: [
@@ -406,7 +406,7 @@ export const EPOCHS_PART_2: EpochData[] = [
         id: "challenger-feynman",
         badge: "Lekcja historii inżynierii · Raport Komisji Rogersa (1986)",
         body: "Śledztwo po katastrofie promu „Challenger” wykazało, że inżynierowie firmy Morton Thiokol (m.in. Roger Boisjoly) wieczorem przed startem błagali o odwołanie misji z powodu ujemnej temperatury usztywniającej uszczelki O-ring. Kierownictwo odrzuciło ich dane pod presją harmonogramu. Fizyk Richard Feynman zamknął raport słynnym zdaniem: „Rzeczywistość musi mieć pierwszeństwo przed wizerunkiem, ponieważ Natury nie da się oszukać”.",
-        sources: "Report of the Presidential Commission on the Space Shuttle Challenger Accident, Appendix F — R. P. Feynman (1986).",
+        sources: "Report of the Presidential Commission on the Space Shuttle Challenger Accident, Appendix F – R. P. Feynman (1986).",
       },
     ],
     bibliography: [
@@ -434,7 +434,7 @@ export const EPOCHS_PART_2: EpochData[] = [
     crossLinks: [
       {
         href: "/historia-polski/prl/",
-        title: "Polska Rzeczpospolita Ludowa — realia gospodarcze epoki Odr i K-202",
+        title: "Polska Rzeczpospolita Ludowa – realia gospodarcze epoki Odr i K-202",
         kind: "chapter",
         badge: "Historia Polski",
       },
@@ -472,24 +472,24 @@ export const EPOCHS_PART_2: EpochData[] = [
     shortTitle: "Internet",
     yearRange: "1995 – 2010",
     subtitle: "Wyszukiwarki, gorączka dot-comów, encyklopedia społeczna i kieszonkowy komputer",
-    seoTitle: "Era Internetu (1995–2010) — Google, bańka dot-com, Wikipedia, Web 2.0 i iPhone | Świadek Dziejów",
+    seoTitle: "Era Internetu (1995–2010) – Google, Web 2.0 | Świadek Dziejów",
     seoDescription:
-      "Jak globalna sieć urosła z 16 milionów do niemal 2 miliardów użytkowników: wyszukiwarki, krach bańki dot-com (2000–2002), Wikipedia, polskie portale i Gadu-Gadu, YouTube oraz premiera iPhone’a.",
+      "Od 16 mln do 1,9 mld internautów: Google i PageRank, pęknięcie bańki dot-com (2000–2002), Wikipedia, Gadu-Gadu, YouTube oraz premiera iPhone’a (2007).",
     ambientEffect: "neural",
     imageWebp: "/historia-technologii/images/epochs/internet.webp",
     imageAlt: "Wizualizacja globalnej sieci połączeń światłowodowych i węzłów wymiany danych ery Internetu",
     ogImage: "/historia-technologii/images/og/era-internetu.jpg",
     description:
-      "W ciągu piętnastu lat sieć urosła z akademickiej ciekawostki używanej przez ułamek procenta ludzkości do głównego układu nerwowego gospodarki, handlu i kultury — przechodząc po drodze przez pierwszą wielką spekulacyjną gorączkę epoki cyfrowej.",
+      "W ciągu piętnastu lat sieć urosła z akademickiej ciekawostki używanej przez ułamek procenta ludzkości do głównego układu nerwowego gospodarki, handlu i kultury – przechodząc po drodze przez pierwszą wielką spekulacyjną gorączkę epoki cyfrowej.",
     pullQuote: {
       text: "Pęknięcie bańki dot-comowej wymiotło z giełdy setki spółek bez modelu biznesowego, ale położyło pod dnem oceanów tysiące kilometrów światłowodów, po których popłynął internet kolejnej dekady.",
       attribution: "Paradoks infrastruktury cyfrowej (2000–2002)",
     },
     content: [
-      "W 1995 roku z Internetu korzystało niespełna 16 milionów ludzi na świecie — około 0,3% populacji Ziemi — łączących się głównie przez trzeszczące modemy telefoniczne (w Polsce przez pamiętny numer dostępowy 0202122 Telekomunikacji Polskiej, podczas gdy w Gdańsku ruszała Wirtualna Polska). Do 2010 roku liczba internautów przekroczyła 1,9 miliarda, a szerokopasmowe łącza stałe oraz Wi-Fi uczyniły dostęp do sieci codziennym medium domowym.",
-      "Euforia inwestycyjna końca lat 90. wywołała jednak spekulacyjną bańkę dot-comów (1997–2000). Spółki dopisujące końcówkę „.com” do nazwy pozyskiwały na giełdzie NASDAQ setki milionów dolarów bez rentownego produktu czy logistyki (symbolem stał się sklep Pets.com, który zbankrutował niespełna dziewięć miesięcy po debiucie giełdowym). Między marcem 2000 a październikiem 2002 roku indeks NASDAQ Composite stracił 78% wartości, zmiatając biliony dolarów wyceny papierowej — choć wybudowane w czasie boomu szkieletowe sieci światłowodowe drastycznie obniżyły koszt transmisji danych na lata.",
+      "W 1995 roku z Internetu korzystało niespełna 16 milionów ludzi na świecie – około 0,3% populacji Ziemi – łączących się głównie przez trzeszczące modemy telefoniczne (w Polsce przez pamiętny numer dostępowy 0202122 Telekomunikacji Polskiej, podczas gdy w Gdańsku ruszała Wirtualna Polska). Do 2010 roku liczba internautów przekroczyła 1,9 miliarda, a szerokopasmowe łącza stałe oraz Wi-Fi uczyniły dostęp do sieci codziennym medium domowym.",
+      "Euforia inwestycyjna końca lat 90. wywołała jednak spekulacyjną bańkę dot-comów (1997–2000). Spółki dopisujące końcówkę „.com” do nazwy pozyskiwały na giełdzie NASDAQ setki milionów dolarów bez rentownego produktu czy logistyki (symbolem stał się sklep Pets.com, który zbankrutował niespełna dziewięć miesięcy po debiucie giełdowym). Między marcem 2000 a październikiem 2002 roku indeks NASDAQ Composite stracił 78% wartości, zmiatając biliony dolarów wyceny papierowej – choć wybudowane w czasie boomu szkieletowe sieci światłowodowe drastycznie obniżyły koszt transmisji danych na lata.",
       "Z kryzysu wyszły obronną ręką platformy rozwiązujące realny problem nadmiaru informacji. Założona w 1998 roku przez doktorantów Uniwersytetu Stanforda Larry’ego Page’a i Sergeya Brina wyszukiwarka Google zastosowała algorytm PageRank, traktujący linki między stronami podobnie jak cytowania w literaturze naukowej. Równolegle handel elektroniczny (Amazon założony w 1994 r., eBay 1995 r., a w Polsce uruchomione w grudniu 1999 r. w Poznaniu Allegro) zmienił nawyki konsumenckie milionów ludzi.",
-      "W styczniu 2001 roku Jimmy Wales i Larry Sanger uruchomili Wikipedię — otwartą encyklopedię współtworzoną przez wolontariuszy (polskojęzyczna edycja wystartowała już we wrześniu 2001 r. i należy do największych na świecie). Mimo początkowego sceptycyzmu środowisk akademickich mechanizm jawnej historii edycji i obowiązku przypisów źródłowych sprawił, że wielotomowe encyklopedie papierowe — z drukowaną od 1768 r. Encyclopaedia Britannica (ostatnie wydanie papierowe w 2010 r.) — ustąpiły pola żywemu kompendium sieciowemu.",
+      "W styczniu 2001 roku Jimmy Wales i Larry Sanger uruchomili Wikipedię – otwartą encyklopedię współtworzoną przez wolontariuszy (polskojęzyczna edycja wystartowała już we wrześniu 2001 r. i należy do największych na świecie). Mimo początkowego sceptycyzmu środowisk akademickich mechanizm jawnej historii edycji i obowiązku przypisów źródłowych sprawił, że wielotomowe encyklopedie papierowe – z drukowaną od 1768 r. Encyclopaedia Britannica (ostatnie wydanie papierowe w 2010 r.) – ustąpiły pola żywemu kompendium sieciowemu.",
       "Połowa pierwszej dekady XXI wieku przyniosła falę tzw. Web 2.0: użytkownicy przestali być wyłącznie biernymi czytelnikami statycznych witryn. W Polsce symbolem komunikacji początku stulecia stał się komunikator Gadu-Gadu Łukasza Foltyna (2000), a globalnie wyrosły serwisy społecznościowe (Facebook, 2004) oraz uruchomiony w lutym 2005 roku YouTube, który oddał możliwość nadawania wideo w ręce niezależnych twórców i popularyzatorów nauki.",
       "9 stycznia 2007 roku Steve Jobs zaprezentował pierwszego iPhone’a z pojemnościowym ekranem wielodotykowym i pełną przeglądarką stron WWW, a rok później ruszyły system Android oraz sklepy z aplikacjami. Choć w 2010 roku roczna sprzedaż smartfonów na świecie wynosiła dopiero około 300 milionów sztuk (stanowiąc mniej niż jedną piątą sprzedawanych telefonów komórkowych), kierunek przemiany był już przesądzony: komputer opuszczał biurko i trafiał na stałe do kieszeni.",
     ],
@@ -558,7 +558,7 @@ export const EPOCHS_PART_2: EpochData[] = [
         date: "1998",
         desc: "Zastąpienie ręcznie układanych katalogów stron (wczesne Yahoo!) oraz prostego zliczania słów kluczowych (AltaVista) analizą macierzową odnośników między witrynami opracowaną na Uniwersytecie Stanforda.",
         impact:
-          "Uczyniło natychmiastowe przeszukiwanie miliardów dokumentów podstawowym odruchem poznawczym współczesnego człowieka — rodząc zarazem ekonomię reklamy kontekstowej i SEO.",
+          "Uczyniło natychmiastowe przeszukiwanie miliardów dokumentów podstawowym odruchem poznawczym współczesnego człowieka – rodząc zarazem ekonomię reklamy kontekstowej i SEO.",
       },
       {
         id: "handel-elektroniczny-i-kryptografia-tls",
@@ -574,7 +574,7 @@ export const EPOCHS_PART_2: EpochData[] = [
         date: "2001",
         desc: "Oprogramowanie MediaWiki łączące natychmiastową publikację z pełnym rejestrem zmian, stronami dyskusji redaktorów oraz wymogiem weryfikowalnych przypisów bibliograficznych.",
         impact:
-          "Stworzyło największe w historii kompendium encyklopedyczne dostępne nieodpłatnie na wolnej licencji — m.in. z ponad 1,6 miliona haseł w języku polskim.",
+          "Stworzyło największe w historii kompendium encyklopedyczne dostępne nieodpłatnie na wolnej licencji – m.in. z ponad 1,6 miliona haseł w języku polskim.",
         polishTrace: true,
       },
       {
@@ -635,13 +635,13 @@ export const EPOCHS_PART_2: EpochData[] = [
     crossLinks: [
       {
         href: "/historia-polski/iii-rp/",
-        title: "Transformacja ustrojowa i gospodarcza III Rzeczypospolitej — Historia Polski",
+        title: "Transformacja ustrojowa i gospodarcza III Rzeczypospolitej – Historia Polski",
         kind: "chapter",
         badge: "Historia Polski",
       },
       {
         href: "/milionerzy-1923",
-        title: "Milionerzy bez chleba (1923) — porównaj gorączkę spekulacyjną z kryzysem walutowym",
+        title: "Milionerzy bez chleba (1923) – porównaj gorączkę spekulacyjną z kryzysem walutowym",
         kind: "app",
         badge: "Symulator ekonomiczny",
       },
@@ -660,7 +660,7 @@ export const EPOCHS_PART_2: EpochData[] = [
       {
         question: "Kiedy ruszyła polskojęzyczna Wikipedia?",
         answer:
-          "Polskojęzyczna edycja Wikipedii została założona 26 września 2001 roku przez Krzysztofa Jasiutowicza i Pawła Jochyma — zaledwie osiem miesięcy po starcie wersji angielskiej.",
+          "Polskojęzyczna edycja Wikipedii została założona 26 września 2001 roku przez Krzysztofa Jasiutowicza i Pawła Jochyma – zaledwie osiem miesięcy po starcie wersji angielskiej.",
       },
     ],
   },
@@ -673,9 +673,9 @@ export const EPOCHS_PART_2: EpochData[] = [
     shortTitle: "Mobile i Chmura",
     yearRange: "2010 – 2020",
     subtitle: "Chmura obliczeniowa, edycja genomu CRISPR, rakiety wielokrotnego użytku i gospodarka uwagi",
-    seoTitle: "Era Mobilna i Chmury (2010–2020) — Chmura, CRISPR-Cas9, Falcon 9 i szczepionki mRNA | Świadek Dziejów",
+    seoTitle: "Era Mobilna i Chmury – CRISPR, Falcon 9, mRNA | Świadek Dziejów",
     seoDescription:
-      "Dekada wszechobecnych smartfonów i chmury: Fukushima (2011), nożyczki genetyczne CRISPR-Cas9 (2012), lądowania Falcona 9 (2015/2016), AlphaGo, Cambridge Analytica i przełom mRNA.",
+      "Chmura obliczeniowa, LTE, Fukushima (2011), edycja genów CRISPR-Cas9, lądowania Falcona 9 (2015–2016), AlphaGo, BLIK oraz technologia mRNA z udziałem UW.",
     ambientEffect: "neural",
     imageWebp: "/historia-technologii/images/epochs/mobile.webp",
     imageAlt: "Nowoczesna serwerownia chmury obliczeniowej i mobilna łączność bezprzewodowa",
@@ -689,10 +689,10 @@ export const EPOCHS_PART_2: EpochData[] = [
     content: [
       "Między 2010 a 2020 rokiem dostęp do sieci przesunął się z biurkowych przeglądarek ku aplikacjom mobilnym działającym nieprzerwanie w tle. Upowszechnienie sieci 4G/LTE, płatności zbliżeniowych (w tym stworzonego w Polsce w 2015 r. systemu płatności mobilnych BLIK) oraz nawigacji satelitarnej w czasie rzeczywistym przeobraziło handel, transport miejski, bankowość i obieg informacji.",
       "Zapleczem tej rewolucji stała się chmura obliczeniowa (AWS uruchomione w 2006 r., Microsoft Azure i Google Cloud rozwijane w kolejnej dekadzie) oraz konteneryzacja (Docker 2013, Kubernetes 2014). Wynajem mocy obliczeniowej na minuty zniósł konieczność kupowania własnych serwerowni przez młode przedsiębiorstwa technologiczne, równocześnie koncentrując jednak kluczową infrastrukturę świata w rękach kilku globalnych operatorów.",
-      "W 2012 roku biochemiczki Emmanuelle Charpentier i Jennifer Doudna wykazały, że bakteryjny system odpornościowy CRISPR-Cas9 można zaprogramować do przecinania nici DNA w ściśle wybranym miejscu genomu (Nagroda Nobla z chemii w 2020 r.). Potężne narzędzie terapii chorób dziedzicznych natychmiast zrodziło też pytania etyczne — szczególnie w 2018 roku, gdy chiński badacz He Jiankui z naruszeniem norm międzynarodowych zmodyfikował zarodki ludzkie.",
-      "W inżynierii kosmicznej przełamano dogmat jednorazowości rakiet nośnych. 21 grudnia 2015 roku podczas misji Orbcomm-OG2 pierwszy stopień orbitalnej rakiety Falcon 9 firmy SpaceX po raz pierwszy w historii wylądował pionowo na lądowisku lądowym LZ-1 na Przylądku Canaveral, a 8 kwietnia 2016 roku w misji CRS-8 powtórzył ten manewr na autonomicznej barce oceanicznej ASDS — obniżając koszt wynoszenia ładunków na niską orbitę okołoziemską o rząd wielkości.",
+      "W 2012 roku biochemiczki Emmanuelle Charpentier i Jennifer Doudna wykazały, że bakteryjny system odpornościowy CRISPR-Cas9 można zaprogramować do przecinania nici DNA w ściśle wybranym miejscu genomu (Nagroda Nobla z chemii w 2020 r.). Potężne narzędzie terapii chorób dziedzicznych natychmiast zrodziło też pytania etyczne – szczególnie w 2018 roku, gdy chiński badacz He Jiankui z naruszeniem norm międzynarodowych zmodyfikował zarodki ludzkie.",
+      "W inżynierii kosmicznej przełamano dogmat jednorazowości rakiet nośnych. 21 grudnia 2015 roku podczas misji Orbcomm-OG2 pierwszy stopień orbitalnej rakiety Falcon 9 firmy SpaceX po raz pierwszy w historii wylądował pionowo na lądowisku lądowym LZ-1 na Przylądku Canaveral, a 8 kwietnia 2016 roku w misji CRS-8 powtórzył ten manewr na autonomicznej barce oceanicznej ASDS – obniżając koszt wynoszenia ładunków na niską orbitę okołoziemską o rząd wielkości.",
       "Dekada ujawniła także kruchość złożonych systemów: w marcu 2011 roku trzęsienie ziemi o magnitudzie 9,0 i fala tsunami wysokości 14–15 metrów zalały awaryjne generatory dieslowskie w japońskiej elektrowni jądrowej Fukushima Daiichi, wywołując stopienie rdzeni trzech reaktorów. Z kolei w sferze cyfrowej wybuch afery Cambridge Analytica w 2018 roku obnażył skalę mikrotargetowania politycznego i handlu profilami psychometrycznymi użytkowników (w tym samym roku w Unii Europejskiej weszło w życie rozporządzenie RODO/GDPR).",
-      "Rok 2020 wystawił globalną infrastrukturę na bezprecedensową próbę pandemii COVID-19. Podczas gdy praca i edukacja przeniosły się na platformy wideokonferencyjne, przełomem biotechnologicznym okazały się szczepionki oparte na informacyjnym kwasie rybonukleinowym (mRNA), rozwijane od dekad przez Katalin Karikó i Drew Weissmana (Nobel 2023). Istotny wkład w trwałość i wydajność translacji terapeutycznego mRNA wniósł również polski zespół chemików i biofizyków z Uniwersytetu Warszawskiego (prof. Jacek Jemielity, dr hab. Joanna Kowalska, dr Edward Darżynkiewicz) — twórcy syntetycznych analogów czapeczki (kapu) końca 5’ nici mRNA zastosowanych w badaniach klinicznych m.in. nad szczepionkami przeciwnowotworowymi.",
+      "Rok 2020 wystawił globalną infrastrukturę na bezprecedensową próbę pandemii COVID-19. Podczas gdy praca i edukacja przeniosły się na platformy wideokonferencyjne, przełomem biotechnologicznym okazały się szczepionki oparte na informacyjnym kwasie rybonukleinowym (mRNA), rozwijane od dekad przez Katalin Karikó i Drew Weissmana (Nobel 2023). Istotny wkład w trwałość i wydajność translacji terapeutycznego mRNA wniósł również polski zespół chemików i biofizyków z Uniwersytetu Warszawskiego (prof. Jacek Jemielity, dr hab. Joanna Kowalska, dr Edward Darżynkiewicz) – twórcy syntetycznych analogów czapeczki (kapu) końca 5’ nici mRNA zastosowanych w badaniach klinicznych m.in. nad szczepionkami przeciwnowotworowymi.",
     ],
     events: [
       {
@@ -797,7 +797,7 @@ export const EPOCHS_PART_2: EpochData[] = [
         id: "internet-rzeczy-i-platnosci-mobilne",
         name: "Czujniki IoT i natychmiastowe płatności mobilne (BLIK)",
         date: "2010–2015",
-        desc: "Miniaturowe układy radiowe niskiej mocy (Bluetooth Low Energy, LoRaWAN, NB-IoT) w przemyśle i telemedycynie oraz tokenizowane systemy płatności natychmiastowych — w tym uruchomiony w lutym 2015 r. przez sześć polskich banków standard BLIK, który stał się jednym z najpowszechniejszych bezkartowych systemów rozliczeń w Europie.",
+        desc: "Miniaturowe układy radiowe niskiej mocy (Bluetooth Low Energy, LoRaWAN, NB-IoT) w przemyśle i telemedycynie oraz tokenizowane systemy płatności natychmiastowych – w tym uruchomiony w lutym 2015 r. przez sześć polskich banków standard BLIK, który stał się jednym z najpowszechniejszych bezkartowych systemów rozliczeń w Europie.",
         impact:
           "Zintegrowało świat fizyczny z telemetrią cyfrową, stawiając jednocześnie nowe wyzwania przed cyberbezpieczeństwem urządzeń domowych i przemysłowych.",
         polishTrace: true,
@@ -815,7 +815,7 @@ export const EPOCHS_PART_2: EpochData[] = [
       {
         id: "falcon9-dates",
         badge: "Przypis redakcji Świadka Dziejów · Precyzja datowania lotów kosmicznych",
-        body: "W zestawieniach popularnych często myli się dwa odrębne kamienie milowe firmy SpaceX: historyczne pierwsze lądowanie stopnia rakiety orbitalnej z 21 grudnia 2015 r. (misja Orbcomm-OG2) odbyło się na lądowisku lądowym LZ-1 na Przylądku Canaveral (miesiąc wcześniej suborbitalny skok wykonała rakieta New Shepard firmy Blue Origin). Natomiast próby morskie w 2015 r. kończyły się rozbiciem stopnia — pierwsze udane posadzenie Falcona 9 na oceanicznej barce ASDS „Of Course I Still Love You” nastąpiło 8 kwietnia 2016 r. w misji zaopatrzeniowej CRS-8.",
+        body: "W zestawieniach popularnych często myli się dwa odrębne kamienie milowe firmy SpaceX: historyczne pierwsze lądowanie stopnia rakiety orbitalnej z 21 grudnia 2015 r. (misja Orbcomm-OG2) odbyło się na lądowisku lądowym LZ-1 na Przylądku Canaveral (miesiąc wcześniej suborbitalny skok wykonała rakieta New Shepard firmy Blue Origin). Natomiast próby morskie w 2015 r. kończyły się rozbiciem stopnia – pierwsze udane posadzenie Falcona 9 na oceanicznej barce ASDS „Of Course I Still Love You” nastąpiło 8 kwietnia 2016 r. w misji zaopatrzeniowej CRS-8.",
         sources: "SpaceX Orbcomm-2 Mission Press Kit (XII 2015); NASA / SpaceX CRS-8 Mission Overview (IV 2016).",
       },
     ],
@@ -838,13 +838,13 @@ export const EPOCHS_PART_2: EpochData[] = [
     crossLinks: [
       {
         href: "/artykuly-historyczne/5-najbardziej-pechowych-miejsc-na-swiecie",
-        title: "5 najbardziej pechowych miejsc na świecie — lekcje kryzysów przemysłowych i środowiskowych",
+        title: "5 najbardziej pechowych miejsc na świecie – lekcje kryzysów przemysłowych i środowiskowych",
         kind: "article",
         badge: "Esej historyczny",
       },
       {
         href: "https://atlas.swiadek-dziejow.pl/?event=aral-sea",
-        title: "Morze Aralskie w Atlasie Świata — przestroga przed niekontrolowaną inżynierią środowiska",
+        title: "Morze Aralskie w Atlasie Świata – przestroga przed niekontrolowaną inżynierią środowiska",
         kind: "atlas",
         badge: "Atlas 3D",
         external: true,
@@ -854,7 +854,7 @@ export const EPOCHS_PART_2: EpochData[] = [
       {
         question: "Kiedy SpaceX po raz pierwszy wylądował rakietą Falcon 9 na barce oceanicznej?",
         answer:
-          "Pierwsze udane pionowe lądowanie stopnia orbitalnego Falcona 9 odbyło się na lądzie (Landing Zone 1) 21 grudnia 2015 roku, natomiast pierwsze udane lądowanie na autonomicznej barce oceanicznej ASDS nastąpiło kilka miesięcy później — 8 kwietnia 2016 roku podczas misji CRS-8.",
+          "Pierwsze udane pionowe lądowanie stopnia orbitalnego Falcona 9 odbyło się na lądzie (Landing Zone 1) 21 grudnia 2015 roku, natomiast pierwsze udane lądowanie na autonomicznej barce oceanicznej ASDS nastąpiło kilka miesięcy później – 8 kwietnia 2016 roku podczas misji CRS-8.",
       },
       {
         question: "Na czym polegał polski wkład zespołu z Uniwersytetu Warszawskiego w badania nad mRNA?",
@@ -877,23 +877,23 @@ export const EPOCHS_PART_2: EpochData[] = [
     shortTitle: "Era AI",
     yearRange: "2020 – 2026",
     subtitle: "Architektura Transformer, zwijanie białek, obliczenia kwantowe i pytanie o granice automatyzacji",
-    seoTitle: "Era Sztucznej Inteligencji (2020–2026) — AlphaFold, modele LLM, fuzja i etyka techniki | Świadek Dziejów",
+    seoTitle: "Era Sztucznej Inteligencji – Transformer, EUV | Świadek Dziejów",
     seoDescription:
-      "Współczesny przełom technologiczny oczami historyka: od architektury Transformer i AlphaFold 2, przez duże modele językowe, zapłon fuzji w NIF i komputery kwantowe, po kryzys weryfikacji źródeł.",
+      "Współczesny przełom oczami historyka: architektura Transformer, AlphaFold 2, litografia EUV, modele LLM, zapłon fuzji w NIF, kubity i krytyka źródeł.",
     ambientEffect: "neural",
     imageWebp: "/historia-technologii/images/epochs/ai.webp",
     imageAlt: "Symboliczna wizualizacja sieci neuronowych i obliczeń wysokiej wydajności ery sztucznej inteligencji",
     ogImage: "/historia-technologii/images/og/era-ai.jpg",
     description:
-      "Po dekadach „zim sztucznej inteligencji” połączenie architektury Transformer, ogromnych zbiorów tekstowych i specjalistycznych akceleratorów krzemowych dało maszynom zdolność przetwarzania języka, kodu i struktur biologicznych — stawiając przed historykami i obywatelami najpoważniejszy od czasów Gutenberga test krytycyzmu wobec źródeł.",
+      "Po dekadach „zim sztucznej inteligencji” połączenie architektury Transformer, ogromnych zbiorów tekstowych i specjalistycznych akceleratorów krzemowych dało maszynom zdolność przetwarzania języka, kodu i struktur biologicznych – stawiając przed historykami i obywatelami najpoważniejszy od czasów Gutenberga test krytycyzmu wobec źródeł.",
     pullQuote: {
-      text: "Żadna technologia w dziejach — od pisma klinowego po duże modele językowe — nie zdjęła z człowieka odpowiedzialności za odróżnienie prawdy od zgrabnie brzmiącego pozoru.",
+      text: "Żadna technologia w dziejach – od pisma klinowego po duże modele językowe – nie zdjęła z człowieka odpowiedzialności za odróżnienie prawdy od zgrabnie brzmiącego pozoru.",
       attribution: "Warsztat historyka w XXI wieku",
     },
     content: [
-      "Korzenie obecnego przełomu sięgają opublikowanej w 2017 roku przez badaczy Google (Ashish Vaswani i współpracownicy, w tym Łukasz Kaiser) architektury sieci neuronowej Transformer opartej na mechanizmie uwagi (self-attention). Zamiast analizować zdanie słowo po słowie, układy te mogły być trenowane masowo równolegle na tysiącach procesorów graficznych GPU wytwarzanych w litografii dalekiego ultrafioletu (EUV) na maszynach niderlandzkiego ASML — najbardziej złożonych urządzeniach optyczno-mechanicznych w dziejach przemysłu.",
+      "Korzenie obecnego przełomu sięgają opublikowanej w 2017 roku przez badaczy Google (Ashish Vaswani i współpracownicy, w tym Łukasz Kaiser) architektury sieci neuronowej Transformer opartej na mechanizmie uwagi (self-attention). Zamiast analizować zdanie słowo po słowie, układy te mogły być trenowane masowo równolegle na tysiącach procesorów graficznych GPU wytwarzanych w litografii dalekiego ultrafioletu (EUV) na maszynach niderlandzkiego ASML – najbardziej złożonych urządzeniach optyczno-mechanicznych w dziejach przemysłu.",
       "Pierwszym wielkim dowodem naukowej użyteczności głębokich sieci neuronowych stał się system AlphaFold 2 zespołu Demisa Hassabisa i Johna Jumpera w DeepMind (2020–2021, Nagroda Nobla z chemii w 2024 r.). Wyznaczenie trójwymiarowej struktury ponad 200 milionów białek na podstawie samej sekwencji aminokwasów rozwiązało pięćdziesięcioletnie wyzwanie biologii strukturalnej, przyspieszając projektowanie enzymów i leków.",
-      "W listopadzie 2022 roku udostępnienie interfejsu konwersacyjnego ChatGPT (a w kolejnych latach rozwój wielomodalnych rodzin modeli GPT, Claude, Gemini oraz otwartych wagowo modeli Llama, Mistral czy polskich modeli językowych PLLuM i Bielik) przeniosło duże modele językowe z laboratoriów badawczych do codziennej pracy programistów, tłumaczy, analityków i uczniów. Istotną rolę w budowie i kierowaniu badaniami nad współczesnymi modelami odegrali polscy informatycy i matematycy — m.in. współzałożyciel OpenAI Wojciech Zaremba oraz główny naukowiec tej instytucji Jakub Pachocki, wywodzący się ze środowiska polskich olimpiad informatycznych i Uniwersytetu Warszawskiego.",
+      "W listopadzie 2022 roku udostępnienie interfejsu konwersacyjnego ChatGPT (a w kolejnych latach rozwój wielomodalnych rodzin modeli GPT, Claude, Gemini oraz otwartych wagowo modeli Llama, Mistral czy polskich modeli językowych PLLuM i Bielik) przeniosło duże modele językowe z laboratoriów badawczych do codziennej pracy programistów, tłumaczy, analityków i uczniów. Istotną rolę w budowie i kierowaniu badaniami nad współczesnymi modelami odegrali polscy informatycy i matematycy – m.in. współzałożyciel OpenAI Wojciech Zaremba oraz główny naukowiec tej instytucji Jakub Pachocki, wywodzący się ze środowiska polskich olimpiad informatycznych i Uniwersytetu Warszawskiego.",
       "Równolegle na styku fizyki i inżynierii trwają prace nad technologiami długiego horyzontu: 5 grudnia 2022 roku w amerykańskim National Ignition Facility (NIF) 192 wiązki laserowe po raz pierwszy uzyskały dodatni bilans zapłonu w kapsułce deuterowo-trytowej (3,15 MJ energii fuzji wobec 2,05 MJ energii wiązki laserowej, choć pobór z sieci elektrycznej całej hali przekraczał 300 MJ). Z kolei układy kwantowe z nadprzewodzącymi i jonowymi kubitami testują progi korekcji błędów kwantowych, a pojazdy autonomiczne (jak floty taksówek Waymo wyposażone w lidary i radary) mierzą się w ruchu miejskim z przypadkami brzegowymi i prawną odpowiedzialnością za bezpieczeństwo.",
       "Z perspektywy historyka techniki połowa lat 20. XXI wieku przypomina jednak nie gotową utopię, lecz klasyczny moment przesilenia instytucjonalnego. Generatywne obrazy, klonowanie głosu i syntetyczne teksty obniżyły koszt masowej dezinformacji oraz zalewu sieci niskiej jakości powielanymi treściami; jednocześnie gwałtownie rośnie zapotrzebowanie centrów danych AI na moc elektryczną i wodę chłodzącą, a prawodawcy (jak uchwalony w 2024 r. unijny AI Act) próbują wyznaczyć granice nadzoru biometrycznego i praw autorskich.",
       "Trzy miliony trzysta tysięcy lat po uderzeniu pierwszego kamienia nad jeziorem Turkana dysponujemy narzędziami zdolnymi symulować białka, pisać kod i tłumaczyć setki języków w ułamku sekundy. Mimo to podstawowe prawo dziejów techniki pozostaje niezmienne: narzędzie mnoży ludzkie możliwości, lecz nigdy nie wybiera za nas celu. Od kamiennego pięściaka po sztuczną inteligencję historia technologii pozostaje historią ludzkiego wyboru i odpowiedzialności.",
@@ -962,7 +962,7 @@ export const EPOCHS_PART_2: EpochData[] = [
         date: "2017–2026",
         desc: "Oparty na mechanizmie uwagi model sieci neuronowej (współtworzony w 2017 r. m.in. przez polskiego informatyka Łukasza Kaisera, a rozwijany w skali wielkoskalowej m.in. pod kierunkiem Jakuba Pachockiego i Wojciecha Zaremby) przewidujący kolejne tokeny na podstawie kontekstu statystycznego miliardów tekstów i wierszy kodu.",
         impact:
-          "Przeobraził wyszukiwanie informacji, tłumaczenia maszynowe i tworzenie oprogramowania — lecz ze względu na probabilistyczną naturę modeli wymaga rygorystycznej weryfikacji faktów u źródeł.",
+          "Przeobraził wyszukiwanie informacji, tłumaczenia maszynowe i tworzenie oprogramowania – lecz ze względu na probabilistyczną naturę modeli wymaga rygorystycznej weryfikacji faktów u źródeł.",
         polishTrace: true,
       },
       {
@@ -1011,7 +1011,7 @@ export const EPOCHS_PART_2: EpochData[] = [
       {
         id: "ai-sober-historiography",
         badge: "Przypis redakcji Świadka Dziejów · Dystans historyka wobec współczesności",
-        body: "Każda wielka fala technologiczna — od kolei żelaznej w latach 40. XIX w. po Internet w 1999 r. — rodziła zarówno katastroficzne wizje natychmiastowego końca ludzkiej pracy, jak i bezkrytyczne obietnice obfitości. Rzetelny warsztat historyczny nakazuje oddzielać mierzalne osiągnięcia inżynieryjne (jak litografia EUV czy baza AlphaFold) od prognoz marketingowych, których weryfikację przyniesie dopiero kolejne pokolenie.",
+        body: "Każda wielka fala technologiczna – od kolei żelaznej w latach 40. XIX w. po Internet w 1999 r. – rodziła zarówno katastroficzne wizje natychmiastowego końca ludzkiej pracy, jak i bezkrytyczne obietnice obfitości. Rzetelny warsztat historyczny nakazuje oddzielać mierzalne osiągnięcia inżynieryjne (jak litografia EUV czy baza AlphaFold) od prognoz marketingowych, których weryfikację przyniesie dopiero kolejne pokolenie.",
         sources: "C. Perez, Technological Revolutions and Financial Capital (2002); D. Acemoglu, S. Johnson, Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity (2023).",
       },
     ],
@@ -1042,13 +1042,13 @@ export const EPOCHS_PART_2: EpochData[] = [
     crossLinks: [
       {
         href: "/artykuly-historyczne/zapomniani-pogromcy-enigmy-jak-trzej-polacy-zamali-szyfr-ktory-mia-byc-nie-do-zamania",
-        title: "Od algebry permutacji Rejewskiego do współczesnej informatyki — esej o Enigmie",
+        title: "Od algebry permutacji Rejewskiego do współczesnej informatyki – esej o Enigmie",
         kind: "article",
         badge: "Korzenie obliczeń",
       },
       {
         href: "/warsztat-historyczny",
-        title: "Warsztat historyczny — jak weryfikować źródła w dobie syntetycznych treści i deepfake’ów",
+        title: "Warsztat historyczny – jak weryfikować źródła w dobie syntetycznych treści i deepfake’ów",
         kind: "workshop",
         badge: "Krytyka źródeł",
       },
@@ -1067,7 +1067,7 @@ export const EPOCHS_PART_2: EpochData[] = [
       {
         question: "Na czym polega „dylemat wagonika” w etyce pojazdów autonomicznych?",
         answer:
-          "Sformułowany przez filozofkę Philippę Foot w 1967 r. eksperyment myślowy (ang. trolley problem) pyta o dopuszczalność wyboru mniejszego zła w sytuacji nieuniknionej kolizji — dziś stanowi punkt odniesienia w dyskusjach o programowaniu zachowań awaryjnych i odpowiedzialności prawnej producentów systemów autonomicznych.",
+          "Sformułowany przez filozofkę Philippę Foot w 1967 r. eksperyment myślowy (ang. trolley problem) pyta o dopuszczalność wyboru mniejszego zła w sytuacji nieuniknionej kolizji – dziś stanowi punkt odniesienia w dyskusjach o programowaniu zachowań awaryjnych i odpowiedzialności prawnej producentów systemów autonomicznych.",
       },
     ],
   },

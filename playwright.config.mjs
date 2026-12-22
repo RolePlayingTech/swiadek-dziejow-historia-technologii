@@ -1,12 +1,42 @@
 import fs from "node:fs";
-import { defineConfig } from "@playwright/test";
+import os from "node:os";
+import path from "node:path";
+import { chromium, defineConfig } from "@playwright/test";
 
-const LOCAL_CACHED_CHROME =
-  "/home/admin/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome";
+function resolveChromiumExecutablePath() {
+  const explicit = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH;
+  if (explicit && fs.existsSync(explicit)) return explicit;
 
-const launchOptions = fs.existsSync(LOCAL_CACHED_CHROME)
-  ? { executablePath: LOCAL_CACHED_CHROME }
-  : {};
+  // Prefer Playwright's own installed Chromium (standard in CI and fresh installs).
+  try {
+    const defaultExe = chromium.executablePath();
+    if (defaultExe && fs.existsSync(defaultExe)) return undefined;
+  } catch {
+    // Fallback below for local environments with a shared ms-playwright cache.
+  }
+
+  if (process.env.CI) return undefined;
+
+  const cacheRoot =
+    process.env.PLAYWRIGHT_BROWSERS_PATH || path.join(os.homedir(), ".cache", "ms-playwright");
+  if (!fs.existsSync(cacheRoot)) return undefined;
+
+  const dirs = fs
+    .readdirSync(cacheRoot)
+    .filter((d) => d.startsWith("chromium-"))
+    .sort()
+    .reverse();
+  for (const dir of dirs) {
+    for (const rel of ["chrome-linux64/chrome", "chrome-linux/chrome"]) {
+      const candidate = path.join(cacheRoot, dir, rel);
+      if (fs.existsSync(candidate)) return candidate;
+    }
+  }
+  return undefined;
+}
+
+const executablePath = resolveChromiumExecutablePath();
+const launchOptions = executablePath ? { executablePath } : {};
 
 export default defineConfig({
   testDir: "./tests/e2e",

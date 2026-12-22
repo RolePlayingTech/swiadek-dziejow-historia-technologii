@@ -113,7 +113,7 @@ export const INTERSTITIAL_QUOTES: InterstitialQuote[] = [
   {
     afterEpochIndex: 0,
     cite: "Wstęp redakcyjny",
-    text: "Historia technologii nie jest kroniką samych maszyn. To opowieść o ludziach, którzy odmówili przyjęcia ograniczeń natury za ostateczne — i o cenie, jaką każde pokolenie płaci za własną potęgę.",
+    text: "Historia technologii nie jest kroniką samych maszyn. To opowieść o ludziach, którzy odmówili przyjęcia ograniczeń natury za ostateczne – i o cenie, jaką każde pokolenie płaci za własną potęgę.",
   },
   {
     afterEpochIndex: 3,

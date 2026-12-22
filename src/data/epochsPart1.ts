@@ -10,9 +10,9 @@ export const EPOCHS_PART_1: EpochData[] = [
     shortTitle: "Kamień i Ogień",
     yearRange: "3 300 000 – 3000 p.n.e.",
     subtitle: "Pierwsze iskry technicznej wyobraźni i narodziny osiadłego świata",
-    seoTitle: "Kamień i Ogień (3,3 mln – 3000 p.n.e.) — Pierwsze narzędzia, rolnictwo i Krzemionki | Świadek Dziejów",
+    seoTitle: "Kamień i Ogień – pierwsze narzędzia i neolit | Świadek Dziejów",
     seoDescription:
-      "Od narzędzi z Lomekwi 3 sprzed 3,3 mln lat i opanowania ognia, przez sztukę naskalną Sulawesi i Lascaux, po rewolucję neolityczną, Krzemionki Opatowskie i koło garncarskie.",
+      "Narzędzia z Lomekwi 3 (3,3 mln lat), ogień, sztuka Sulawesi i Lascaux, rewolucja neolityczna, kopalnie w Krzemionkach i waza z Bronocic.",
     ambientEffect: "fire",
     imageWebp: "/historia-technologii/images/epochs/stone.webp",
     imageAlt: "Wytwórca narzędzi krzemiennych przy ognisku na tle malowideł naskalnych epoki kamienia",
@@ -25,10 +25,10 @@ export const EPOCHS_PART_1: EpochData[] = [
     },
     content: [
       "Dzieje techniki nie zaczynają się od kół zębatych ani nawet od rolnictwa. Ich punktem wyjścia była chwila, w której praprzodek człowieka uderzył jednym kamieniem o drugi pod kontrolowanym kątem, uzyskując ostrą krawędź tnącą. Ten akt celowego przeobrażenia materii oddzielił ewolucję czysto biologiczną od ewolucji kulturowej.",
-      "Najstarsze znane wyroby kamienne — odkryte w 2011 i opisane w 2015 roku na stanowisku Lomekwi 3 nad jeziorem Turkana w Kenii — liczą około 3,3 miliona lat i poprzedzają pojawienie się rodzaju Homo. Późniejsza kultura olduwajska i pięściaki aszelskie dowodzą, że obróbka surowca wymagała planowania wieloetapowego oraz społecznego uczenia się rzemiosła.",
+      "Najstarsze znane wyroby kamienne – odkryte w 2011 i opisane w 2015 roku na stanowisku Lomekwi 3 nad jeziorem Turkana w Kenii – liczą około 3,3 miliona lat i poprzedzają pojawienie się rodzaju Homo. Późniejsza kultura olduwajska i pięściaki aszelskie dowodzą, że obróbka surowca wymagała planowania wieloetapowego oraz społecznego uczenia się rzemiosła.",
       "Drugi fundamentalny przełom przyniosło opanowanie ognia między 1,5 miliona a 790 tysiącami lat temu (stanowiska Wonderwerk w RPA i Geszer Benot Ja’akow w Lewancie). Termiczna obróbka mięsa i bulw radykalnie zwiększyła przyswajalność kalorii, co według hipotezy „kosztownej tkanki” umożliwiło skrócenie układu pokarmowego i energetyczne utrzymanie znacznie większego mózgu.",
-      "Między około 45 000 a 40 000 p.n.e. rozwinęła się wczesna sztuka naskalna — od figuratywnych malowideł na wyspie Sulawesi i szablonów dłoni w El Castillo, przez jaskinię Chauvet (ok. 32 000 p.n.e.), aż po późnomagdaleńskie polichromie Lascaux (ok. 17 000–15 000 p.n.e.) i Altamiry (ok. 14 000 p.n.e.). Kościane igły z uszkiem, harpuny, miotacze oszczepów (atlatl) oraz flety z kości ptaków pokazują splot techniki przetrwania ze światem symbolicznym.",
-      "Około 10 000 p.n.e. w Żyznym Półksiężycu — a niezależnie także w dolinach Jangcy i Żółtej Rzeki, Mezoameryce oraz Nowej Gwinei — rozpoczęła się rewolucja neolityczna. Udomowienie pszenicy, jęczmienia, kóz i owiec zastąpiło gospodarkę łowiecko-zbieracką stałym osadnictwem. W anatolijskim Çatalhöyük (ok. 7400–6200 p.n.e.) tysiące ludzi mieszkało w zwartej zabudowie ceglanej, obrabiając obsydian, len i glinę.",
+      "Między około 45 000 a 40 000 p.n.e. rozwinęła się wczesna sztuka naskalna – od figuratywnych malowideł na wyspie Sulawesi i szablonów dłoni w El Castillo, przez jaskinię Chauvet (ok. 32 000 p.n.e.), aż po późnomagdaleńskie polichromie Lascaux (ok. 17 000–15 000 p.n.e.) i Altamiry (ok. 14 000 p.n.e.). Kościane igły z uszkiem, harpuny, miotacze oszczepów (atlatl) oraz flety z kości ptaków pokazują splot techniki przetrwania ze światem symbolicznym.",
+      "Około 10 000 p.n.e. w Żyznym Półksiężycu – a niezależnie także w dolinach Jangcy i Żółtej Rzeki, Mezoameryce oraz Nowej Gwinei – rozpoczęła się rewolucja neolityczna. Udomowienie pszenicy, jęczmienia, kóz i owiec zastąpiło gospodarkę łowiecko-zbieracką stałym osadnictwem. W anatolijskim Çatalhöyük (ok. 7400–6200 p.n.e.) tysiące ludzi mieszkało w zwartej zabudowie ceglanej, obrabiając obsydian, len i glinę.",
       "Na ziemiach polskich znakomitym pomnikiem neolitycznej inżynierii są kopalnie krzemienia pasiastego w Krzemionkach Opatowskich (ok. 3900–1600 p.n.e., lista UNESCO). Górnicy schodzili tam szybami na głębokość dziewięciu metrów, drążyli podziemne komory eksploatacyjne z filarami oporowymi i wymuszoną wentylacją kominową, a wygładzone siekiery rozprowadzali w promieniu ponad sześciuset kilometrów.",
     ],
     events: [
@@ -61,7 +61,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         sortYear: -43500,
         title: "Techniki barwnikowe i sztuka jaskiniowa",
         description:
-          "Od najstarszych wizerunków na Sulawesi (~43 500 p.n.e.) po Chauvet (~32 000 p.n.e.) oraz magdaleńskie Lascaux (~17 000–15 000 p.n.e.) — opracowanie spoiw mineralnych, rusztowań i lampek tłuszczowych.",
+          "Od najstarszych wizerunków na Sulawesi (~43 500 p.n.e.) po Chauvet (~32 000 p.n.e.) oraz magdaleńskie Lascaux (~17 000–15 000 p.n.e.) – opracowanie spoiw mineralnych, rusztowań i lampek tłuszczowych.",
         type: "success",
       },
       {
@@ -95,14 +95,14 @@ export const EPOCHS_PART_1: EpochData[] = [
       { number: "3,3 mln", label: "lat udokumentowanej obróbki kamienia" },
       { number: "~790 tys.", label: "lat pewnych palenisk (Geszer Benot Ja’akow)" },
       { number: "4000+", label: "szybów neolitycznych w Krzemionkach" },
-      { number: "~3500 p.n.e.", label: "waza z Bronocic — najstarszy rysunek wozu" },
+      { number: "~3500 p.n.e.", label: "waza z Bronocic – najstarszy rysunek wozu" },
     ],
     inventions: [
       {
         id: "narzedzia-kamienne",
         name: "Narzędzia kamienne i technika odłupkowa",
         date: "ok. 3 300 000 p.n.e.",
-        desc: "Od prostych otoczaków z Lomekwi 3 i wąwozu Olduvai, przez symetryczne pięściaki aszelskie, aż po wyrafinowaną metodę lewaluaską i mikrolity osadzane w drzewcach za pomocą dziegciu brzozowego — pierwszego syntetycznego kleju w dziejach.",
+        desc: "Od prostych otoczaków z Lomekwi 3 i wąwozu Olduvai, przez symetryczne pięściaki aszelskie, aż po wyrafinowaną metodę lewaluaską i mikrolity osadzane w drzewcach za pomocą dziegciu brzozowego – pierwszego syntetycznego kleju w dziejach.",
         impact:
           "Zastąpiły kły i pazury wyspecjalizowanym zestawem ostrzy, skrobaczy i wierteł, otwierając hominidom nowe nisze ekologiczne od sawanny po strefę subarktyczną.",
       },
@@ -110,7 +110,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         id: "ogien",
         name: "Kontrola ognia i obróbka cieplna",
         date: "ok. 1 500 000 – 790 000 p.n.e.",
-        desc: "Homo erectus nauczył się podtrzymywać i przenosić płomień, a późniejsze gatunki — niecić iskrę krzemieniem z pirytem oraz tarciem drewna. Ogień służył nie tylko do pieczenia żywności, lecz także do hartowania drewnianych włóczni i kontrolowanego wygrzewania krzemienia.",
+        desc: "Homo erectus nauczył się podtrzymywać i przenosić płomień, a późniejsze gatunki – niecić iskrę krzemieniem z pirytem oraz tarciem drewna. Ogień służył nie tylko do pieczenia żywności, lecz także do hartowania drewnianych włóczni i kontrolowanego wygrzewania krzemienia.",
         impact:
           "Wydłużył aktywną dobę człowieka poza zachód słońca, zapewnił ochronę przed drapieżnikami i stworzył wieczorne ognisko jako przestrzeń rozwoju języka oraz przekazu ustnego.",
       },
@@ -196,7 +196,7 @@ export const EPOCHS_PART_1: EpochData[] = [
       },
       {
         href: "/warsztat-historyczny",
-        title: "Warsztat historyczny — jak archeologia oddziela dowód od hipotezy",
+        title: "Warsztat historyczny – jak archeologia oddziela dowód od hipotezy",
         kind: "workshop",
         badge: "Ćwiczenie ze źródłami",
       },
@@ -228,15 +228,15 @@ export const EPOCHS_PART_1: EpochData[] = [
     shortTitle: "Starożytność",
     yearRange: "3000 p.n.e. – 500 n.e.",
     subtitle: "Pismo, brąz, żelazo i monumentalna inżynieria wielkich imperiów",
-    seoTitle: "Starożytne Cywilizacje (3000 p.n.e. – 500 n.e.) — Pismo, akwedukty, Antikythera i Biskupin | Świadek Dziejów",
+    seoTitle: "Starożytne Cywilizacje – pismo, Antykithera | Świadek Dziejów",
     seoDescription:
-      "Pismo klinowe Sumerów, Wielka Piramida, inżynieria grodu w Biskupinie (738 p.n.e.), akwedukty i beton rzymski, Mechanizm z Antykithery oraz prawda o Bibliotece Aleksandryjskiej.",
+      "Pismo klinowe Sumerów, Wielka Piramida, gród w Biskupinie (738 p.n.e.), akwedukty, beton rzymski, Mechanizm z Antykithery i Biblioteka Aleksandryjska.",
     ambientEffect: null,
     imageWebp: "/historia-technologii/images/epochs/ancient.webp",
     imageAlt: "Starożytna architektura kamienna i przyrządy pomiarowe świata śródziemnomorskiego",
     ogImage: "/historia-technologii/images/og/starozytne-cywilizacje.jpg",
     description:
-      "Od tabliczek księgowych z Uruk i piramid Starego Państwa po samonaprawiający się beton Rzymu i przekładnie z Antykithery — starożytność przekształciła rzemiosło w skodyfikowaną wiedzę matematyczną, hydrauliczną i metalurgiczną.",
+      "Od tabliczek księgowych z Uruk i piramid Starego Państwa po samonaprawiający się beton Rzymu i przekładnie z Antykithery – starożytność przekształciła rzemiosło w skodyfikowaną wiedzę matematyczną, hydrauliczną i metalurgiczną.",
     pullQuote: {
       text: "Wynalezienie pisma uwolniło technikę z uwięzi ludzkiej pamięci: odtąd receptura wytopu brązu, pomiar wylewów Nilu i dowód geometryczny mogły przetrwać śmierć swojego twórcy.",
       attribution: "Dzieje piśmiennictwa i nauki starożytnej",
@@ -244,10 +244,10 @@ export const EPOCHS_PART_1: EpochData[] = [
     content: [
       "Przełom między IV a III tysiącleciem p.n.e. w Mezopotamii i Egipcie przyniósł instytucję, bez której złożona inżynieria byłaby niemożliwa: pismo. Sumeryjski zapis klinowy w Uruk (ok. 3400–3200 p.n.e.) narodził się z rachunkowości świątynnej i magazynowej, nie z poezji. Pozwolił rejestrować przydziały zboża, wymiary kanałów irygacyjnych i tablice astronomiczne ponad pokoleniami.",
       "W Egipcie okresu IV dynastii organizacja logistyczna państwa osiągnęła skalę widoczną w Wielkiej Piramidzie Cheopsa w Gizie (ok. 2560 p.n.e.). Papirusy z Wadi al-Dżarf (dziennik inspektora Merera, odkryty w 2013 r.) potwierdziły, że dziesiątki tysięcy wykwalifikowanych robotników spławiały wapienne bloki z kamieniołomów w Tura siecią sztucznych kanałów i portów rzecznych z dokładnością geometryczną ułamka stopnia.",
-      "Świat grecko-hellenistyczny połączył obserwację z dowodem dedukcyjnym. Archimedes z Syrakuz (III w. p.n.e.) sformułował prawa dźwigni i hydrostatyki, Ktesibios i Filon z Bizancjum rozwijali pneumatykę, a datowany na II–I w. p.n.e. Mechanizm z Antykithery — wyposażony w co najmniej 37 brązowych kół zębatych z przekładnią epicykliczną — obliczał cykle Metona i Sarosa, fazy Księżyca oraz terminy igrzysk panhelleńskich.",
-      "Rzymianie uczynili z inżynierii fundament spójności terytorialnej: ponad 80 000 kilometrów bitych dróg kamiennych, jedenaście akweduktów stolicy o precyzyjnym spadku grawitacyjnym oraz opus caementicium — beton wiążący pod wodą dzięki pucolanie wulkanicznej i reaktywnym grudkom wapna, z którego wzniesiono port w Cezarei oraz niezbrojoną kopułę Panteonu o średnicy 43,3 metra.",
+      "Świat grecko-hellenistyczny połączył obserwację z dowodem dedukcyjnym. Archimedes z Syrakuz (III w. p.n.e.) sformułował prawa dźwigni i hydrostatyki, Ktesibios i Filon z Bizancjum rozwijali pneumatykę, a datowany na II–I w. p.n.e. Mechanizm z Antykithery – wyposażony w co najmniej 37 brązowych kół zębatych z przekładnią epicykliczną – obliczał cykle Metona i Sarosa, fazy Księżyca oraz terminy igrzysk panhelleńskich.",
+      "Rzymianie uczynili z inżynierii fundament spójności terytorialnej: ponad 80 000 kilometrów bitych dróg kamiennych, jedenaście akweduktów stolicy o precyzyjnym spadku grawitacyjnym oraz opus caementicium – beton wiążący pod wodą dzięki pucolanie wulkanicznej i reaktywnym grudkom wapna, z którego wzniesiono port w Cezarei oraz niezbrojoną kopułę Panteonu o średnicy 43,3 metra.",
       "Równolegle w Azji kształtowały się filary przyszłej cywilizacji globalnej: w Chinach dynastii Han udoskonalono wytop żeliwa w piecach dmuchowych i wytwarzanie papieru czerpanego (Cai Lun, ok. 105 n.e.), w Persji budowano podziemne kanały nawadniające (kanaty) minimalizujące parowanie wody na pustyni, a uczeni indyjscy stworzyli dziesiętny system pozycyjny z symbolem zera.",
-      "Także poza światem śródziemnomorskim powstawały zaawansowane założenia inżynieryjne epoki żelaza. Zimą 738/737 r. p.n.e. — co z roczną precyzją ustaliła dendrochronologia drewna dębowego — społeczność kultury łużyckiej wzniosła na wyspie Jeziora Biskupińskiego regularną osadę obronną ze 106 jednakowymi domostwami w trzynastu równoległych rzędach, moszczonymi drewnem ulicami i falochronem z ukośnie wbitych pali.",
+      "Także poza światem śródziemnomorskim powstawały zaawansowane założenia inżynieryjne epoki żelaza. Zimą 738/737 r. p.n.e. – co z roczną precyzją ustaliła dendrochronologia drewna dębowego – społeczność kultury łużyckiej wzniosła na wyspie Jeziora Biskupińskiego regularną osadę obronną ze 106 jednakowymi domostwami w trzynastu równoległych rzędach, moszczonymi drewnem ulicami i falochronem z ukośnie wbitych pali.",
     ],
     events: [
       {
@@ -255,7 +255,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         sortYear: -3400,
         title: "Narodziny pisma klinowego w Sumerze",
         description:
-          "Tabliczki z Uruk utrwalają rachunki gospodarcze, miary powierzchni i spisy zawodów — początek zewnętrznej pamięci informacyjnej ludzkości.",
+          "Tabliczki z Uruk utrwalają rachunki gospodarcze, miary powierzchni i spisy zawodów – początek zewnętrznej pamięci informacyjnej ludzkości.",
         type: "success",
       },
       {
@@ -280,7 +280,7 @@ export const EPOCHS_PART_1: EpochData[] = [
       {
         year: "312 p.n.e.",
         sortYear: -312,
-        title: "Aqua Appia — pierwszy akwedukt Rzymu",
+        title: "Aqua Appia – pierwszy akwedukt Rzymu",
         description:
           "Cenzor Appiusz Klaudiusz Ślepy inicjuje budowę 16-kilometrowego wodociągu podziemnego oraz drogi Via Appia, otwierając złoty wiek rzymskiej infrastruktury publicznej.",
         type: "success",
@@ -329,7 +329,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         id: "papirus",
         name: "Papirus i organizacja archiwów",
         date: "ok. 3000 p.n.e.",
-        desc: "Egipcjanie rozcinali rdzeń cibory papirusowej (Cyperus papyrus) na cienkie paski, układali je w dwie prostopadłe warstwy, moczyli w wodzie nilowej, prasowali i gładzili. Najdłuższy zachowany zwój — Wielki Papirus Harrisa I z czasów Ramzesa IV (obecnie w British Museum) — mierzy 41 metrów długości.",
+        desc: "Egipcjanie rozcinali rdzeń cibory papirusowej (Cyperus papyrus) na cienkie paski, układali je w dwie prostopadłe warstwy, moczyli w wodzie nilowej, prasowali i gładzili. Najdłuższy zachowany zwój – Wielki Papirus Harrisa I z czasów Ramzesa IV (obecnie w British Museum) – mierzy 41 metrów długości.",
         impact:
           "Lekki, elastyczny nośnik zastąpił ciężkie tabliczki gliniane w całym basenie Morza Śródziemnego na ponad trzy tysiąclecia, aż po upowszechnienie pergaminowych kodeksów i papieru.",
       },
@@ -339,7 +339,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         date: "ok. 2500 / 50 p.n.e.",
         desc: "Początkowo wytwarzane w Mezopotamii i Egipcie jako barwne paciorki i naczynia formowane na rdzeniu z piasku kwarcowego, sody i wapna. Przełom przyniosło wynalezienie piszczeli szklarskiej w Syrii i Palestynie ok. połowy I w. p.n.e., pozwalające wydmuchiwać cienkościenne naczynia w kilka minut.",
         impact:
-          "Przekształciło szkło z dobra luksusowego w powszechny materiał laboratoryjny, okienny i optyczny — daleki przodek średniowiecznych soczewek, mikroskopów i teleskopów.",
+          "Przekształciło szkło z dobra luksusowego w powszechny materiał laboratoryjny, okienny i optyczny – daleki przodek średniowiecznych soczewek, mikroskopów i teleskopów.",
       },
       {
         id: "inzynieria-biskupina",
@@ -410,13 +410,13 @@ export const EPOCHS_PART_1: EpochData[] = [
     crossLinks: [
       {
         href: "/artykuly-historyczne/biskupin-nie-byl-praslowianska-stolica",
-        title: "Biskupin nie był prasłowiańską stolicą — artykuł źródłowy",
+        title: "Biskupin nie był prasłowiańską stolicą – artykuł źródłowy",
         kind: "article",
         badge: "Esej historyczny",
       },
       {
         href: "/historia-polski/przed-chrztem/",
-        title: "Ziemie polskie przed chrztem — Rozdział 01 Historii Polski",
+        title: "Ziemie polskie przed chrztem – Rozdział 01 Historii Polski",
         kind: "chapter",
         badge: "Historia Polski",
       },
@@ -453,10 +453,10 @@ export const EPOCHS_PART_1: EpochData[] = [
     title: "Średniowiecze i Renesans",
     shortTitle: "Średniowiecze",
     yearRange: "500 – 1700",
-    subtitle: "Ciągłość innowacji — od młynów, zegarów i uniwersytetów po prasę Gutenberga i rewolucję naukową",
-    seoTitle: "Średniowiecze i Renesans (500–1700) — Druk Gutenberga, młyny, Kopernik i Poczta Królewska | Świadek Dziejów",
+    subtitle: "Ciągłość innowacji – od młynów, zegarów i uniwersytetów po prasę Gutenberga i rewolucję naukową",
+    seoTitle: "Średniowiecze i Renesans – druk, Kopernik | Świadek Dziejów",
     seoDescription:
-      "Prawdziwa historia techniki średniowiecza i renesansu: Złoty Wiek Islamu, chiński proch i kompas, młyny wodne, zegar mechaniczny, prasa Gutenberga, Kopernik, Poczta 1558 i teleskop.",
+      "Technika średniowiecza i renesansu: Złoty Wiek Islamu, proch i kompas, młyny wodne, zegar mechaniczny, druk Gutenberga, Kopernik, Poczta 1558 i teleskop.",
     ambientEffect: "ink",
     imageWebp: "/historia-technologii/images/epochs/medieval.webp",
     imageAlt: "Warsztat drukarski epoki Jana Gutenberga z drewnianą prasą śrubową i kasetami czcionek",
@@ -464,16 +464,16 @@ export const EPOCHS_PART_1: EpochData[] = [
     description:
       "Wbrew renesansowemu stereotypowi „wieków ciemnych” średniowiecze dokonało przełomu energetycznego i instytucjonalnego, a druk ruchomą czcionką, nawigacja oceaniczna oraz heliocentryzm Kopernika otworzyły nowożytną naukę.",
     pullQuote: {
-      text: "Prasa z Moguncji nie była tylko nowym narzędziem rzemieślnika — była pierwszym w dziejach Europy wzmacniaczem informacji, którego żaden cenzor ani monarcha nie zdołał już zatrzymać.",
+      text: "Prasa z Moguncji nie była tylko nowym narzędziem rzemieślnika – była pierwszym w dziejach Europy wzmacniaczem informacji, którego żaden cenzor ani monarcha nie zdołał już zatrzymać.",
       attribution: "Rewolucja typograficzna XV wieku",
     },
     content: [
       "Określenie średniowiecza mianem „wieków ciemnych” powstało jako polemiczne hasło humanistów XIV–XVIII stulecia, nie zaś opis dziejów techniki. W rzeczywistości między VI a XIV wiekiem łacińska Europa pokryła rzeki dziesiątkami tysięcy młynów wodnych z wałem krzywkowym (w samym angielskim Domesday Book z 1086 r. spisano ich 5624), wprowadziła pług koleśny z odkładnicą, chomąto końskie, wiatraki, okulary (~1286) i mechaniczny zegar wieżowy z wychwytem (~1280).",
       "Decydującym pomostem cywilizacyjnym był Złoty Wiek świata arabsko-muzułmańskiego (VIII–XIV w.) oraz innowacje Chin dynastii Tang i Song. W Bagdadzie, Kairze i Kordobie uczeni tacy jak Al-Chwarizmi (algebra i cyfry indyjsko-arabskie), Ibn al-Hajsam (optyka eksperymentalna w Księdze optyki z ok. 1021 r.) czy Al-Dżazari (automaty wodne i mechanizmy korbowe) krytycznie rozwinęli dziedzictwo greckie, przekazywane następnie łacińskiej Europie przez ośrodki tłumaczeniowe w Toledo i na Sycylii. Z Chin napłynęły zaś papier, proch dymny, druk czcionkowy Bi Shenga (~1040) oraz kompas magnetyczny.",
-      "Około 1440–1450 roku w Moguncji Jan Gutenberg połączył w jeden spójny system procesowy metalurgiczny aparat do odlewania czcionek ze stopu ołowiu, cyny i antymonu, gęstą farbę pokostową oraz zmodyfikowaną prasę śrubową. Do 1500 roku europejskie oficyny wytłoczyły miliony inkunabułów — w tym pierwsze druki krakowskie Kaspera Straubego z lat 1473–1477 — radykalnie obniżając koszt książki.",
+      "Około 1440–1450 roku w Moguncji Jan Gutenberg połączył w jeden spójny system procesowy metalurgiczny aparat do odlewania czcionek ze stopu ołowiu, cyny i antymonu, gęstą farbę pokostową oraz zmodyfikowaną prasę śrubową. Do 1500 roku europejskie oficyny wytłoczyły miliony inkunabułów – w tym pierwsze druki krakowskie Kaspera Straubego z lat 1473–1477 – radykalnie obniżając koszt książki.",
       "Nowe przyrządy nawigacyjne (busola, astrolabium morskie, laska Jakuba) i poszycie karawel pozwoliły żeglarzom portugalskim i hiszpańskim opłynąć Afrykę (Vasco da Gama, 1497–1498) i dotrzeć do Ameryki (Krzysztof Kolumb, 1492). Sieć handlu oceanicznego scaliła gospodarkę globu, przynosząc równocześnie kolonialną przemoc, transatlantycki handel niewolnikami i katastrofę epidemiczną rdzennych społeczeństw.",
       "Równolegle Rzeczpospolita XVI wieku budowała nowoczesną infrastrukturę informacyjną i naukową. W 1543 roku norymberskie wydanie „De revolutionibus orbium coelestium” kanonika warmińskiego Mikołaja Kopernika zburzyło ptolemejski geocentryzm, a 18 października 1558 roku król Zygmunt II August ustanowił stałą Pocztę Królewską na trasie Kraków–Wiedeń–Wenecja z rozstawnymi końmi, skracającą obieg listów dyplomatycznych i kupieckich do niespełna dziesięciu dni.",
-      "Gdy w październiku 1608 roku holenderski optyk Hans Lippershey wystąpił w Hadze o przywilej na lunetę (odrzucony przez Stany Generalne z uwagi na łatwość skopiowania przyrządu), wieść dotarła w ciągu miesięcy do Padwy. W 1609 roku Galileusz zbudował własny teleskop o dwudziestokrotnym powiększeniu, dostrzegając góry na Księżycu, fazy Wenus i cztery księżyce Jowisza — eksperymentalny fundament rewolucji naukowej.",
+      "Gdy w październiku 1608 roku holenderski optyk Hans Lippershey wystąpił w Hadze o przywilej na lunetę (odrzucony przez Stany Generalne z uwagi na łatwość skopiowania przyrządu), wieść dotarła w ciągu miesięcy do Padwy. W 1609 roku Galileusz zbudował własny teleskop o dwudziestokrotnym powiększeniu, dostrzegając góry na Księżycu, fazy Wenus i cztery księżyce Jowisza – eksperymentalny fundament rewolucji naukowej.",
     ],
     events: [
       {
@@ -515,7 +515,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         sortYear: 1492,
         title: "Oceaniczna nawigacja: Kolumb i Vasco da Gama",
         description:
-          "Połączenie żagli rejowych i łacińskich, steru zawiasowego oraz tablic deklinacji słonecznej otwiera stałe szlaki transoceaniczne — wraz z ekspansją kolonialną.",
+          "Połączenie żagli rejowych i łacińskich, steru zawiasowego oraz tablic deklinacji słonecznej otwiera stałe szlaki transoceaniczne – wraz z ekspansją kolonialną.",
         type: "neutral",
       },
       {
@@ -560,7 +560,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         id: "proch-i-artyleria",
         name: "Proch strzelniczy i machiny oblężnicze",
         date: "ok. 850 – XV w.",
-        desc: "Zanim działa prochowe skruszyły średniowieczne mury (jak pod Konstantynopolem w 1453 r.), szczyt inżynierii mechanicznej stanowił trebusz przeciwwagowy wyrzucający stutonowe głazy dzięki energii potencjalnej skrzyni balastowej. Proch dymny z saletry, siarki i węgla stopniowo wyparł machiny neurobalistyczne i grawitacyjne.",
+        desc: "Zanim działa prochowe skruszyły średniowieczne mury (jak pod Konstantynopolem w 1453 r.), szczyt inżynierii mechanicznej stanowił trebusz przeciwwagowy wyrzucający stukilogramowe głazy (ok. 50–150 kg) dzięki energii potencjalnej skrzyni balastowej. Proch dymny z saletry, siarki i węgla stopniowo wyparł machiny neurobalistyczne i grawitacyjne.",
         impact:
           "Wymusił przebudowę zamków w nowożytne twierdze bastionowe (trace italienne), podniósł koszty prowadzenia wojny i wzmocnił scentralizowane monarchie kosztem rycerstwa feudalnego.",
       },
@@ -576,7 +576,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         id: "zegar-mechaniczny",
         name: "Zegar mechaniczny z wychwytem szpindlowym",
         date: "ok. 1280",
-        desc: "Zastąpienie zawodnych klepsydr wodnych (zamarzających zimą) ciężarem napędowym regulowanym rytmicznym wychwytem wrzecionowym z kolebnikiem (foliot). W XIV wieku zegary wieżowe — od Mediolanu i Salisbury po Wrocław i Kraków — wybiły świeckie, równe godziny przez cały rok.",
+        desc: "Zastąpienie zawodnych klepsydr wodnych (zamarzających zimą) ciężarem napędowym regulowanym rytmicznym wychwytem wrzecionowym z kolebnikiem (foliot). W XIV wieku zegary wieżowe – od Mediolanu i Salisbury po Wrocław i Kraków – wybiły świeckie, równe godziny przez cały rok.",
         impact:
           "Lewis Mumford uznał zegar, a nie maszynę parową, za kluczowy wynalazek nowoczesnej cywilizacji przemysłowej: zsynchronizował pracę miejską, handel i pomiary fizyczne.",
       },
@@ -594,7 +594,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         date: "ok. 1440–1450",
         desc: "Istotą wynalazku z Moguncji był ręczny przyrząd odlewniczy (maszynka odlewnicza) pozwalający błyskawicznie odlewać tysiące identycznych czcionek o stałej wysokości ze stopu ołowiu, cyny i antymonu, w połączeniu z tłustą farbą drukarską i prasą śrubową.",
         impact:
-          "Umożliwił standaryzację tekstów naukowych, map i tablic astronomicznych, przyspieszył Reformację oraz ukształtowanie literackich języków narodowych, w tym renesansowej polszczyzny.",
+          "Umożliwił standaryzację tekstów naukowych, map i tablic astronomicznych, przyspieszył reformację oraz ukształtowanie literackich języków narodowych, w tym renesansowej polszczyzny.",
       },
       {
         id: "poczta-i-logistyka-informacji",
@@ -640,7 +640,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         citation: "Kopernik, M. (1543). De revolutionibus orbium coelestium libri VI. Norymberga: Johannes Petreius.",
       },
       {
-        citation: "Banaszak, M., Pańków, S. / Muzeum Poczty i Telekomunikacji we Wrocławiu — dokumenty fundacyjne Poczty Królewskiej Zygmunta II Augusta (1558).",
+        citation: "Banaszak, M., Pańków, S. / Muzeum Poczty i Telekomunikacji we Wrocławiu – dokumenty fundacyjne Poczty Królewskiej Zygmunta II Augusta (1558).",
       },
     ],
     videos: [
@@ -653,8 +653,14 @@ export const EPOCHS_PART_1: EpochData[] = [
     ],
     crossLinks: [
       {
+        href: "/artykuly-historyczne/jan-gutenberg-rewolucja-druku-ruchoma-czcionka-europa",
+        title: "Jan Gutenberg i rewolucja druku – jak ruchoma czcionka zmieniła Europę",
+        kind: "article",
+        badge: "Artykuł źródłowy",
+      },
+      {
         href: "/wielki-trebusz",
-        title: "Wielki Trebusz 3D — przetestuj fizykę średniowiecznej machiny oblężniczej",
+        title: "Wielki Trebusz 3D – przetestuj fizykę średniowiecznej machiny oblężniczej",
         kind: "app",
         badge: "Symulator 3D",
       },
@@ -666,7 +672,7 @@ export const EPOCHS_PART_1: EpochData[] = [
       },
       {
         href: "/historia-polski/zloty-wiek/",
-        title: "Złoty Wiek i renesans kopernikański — Rozdział Historii Polski",
+        title: "Złoty Wiek i renesans kopernikański – Rozdział Historii Polski",
         kind: "chapter",
         badge: "Historia Polski",
       },
@@ -682,7 +688,7 @@ export const EPOCHS_PART_1: EpochData[] = [
       {
         question: "Czym różnił się wynalazek Gutenberga od wcześniejszego druku w Chinach i Korei?",
         answer:
-          "W Chinach (Bi Sheng, ok. 1040) i Korei (metalowa czcionka Jikji, 1377) stosowano ruchome znaki wcześniej niż w Europie, jednak alfabet łaciński liczący kilkadziesiąt liter — w połączeniu z ręczną maszynką odlewniczą Gutenberga, farbą olejną i prasą śrubową — pozwolił na bezprecedensowo szybkie i tanie składanie całych ksiąg.",
+          "W Chinach (Bi Sheng, ok. 1040) i Korei (metalowa czcionka Jikji, 1377) stosowano ruchome znaki wcześniej niż w Europie, jednak alfabet łaciński liczący kilkadziesiąt liter – w połączeniu z ręczną maszynką odlewniczą Gutenberga, farbą olejną i prasą śrubową – pozwolił na bezprecedensowo szybkie i tanie składanie całych ksiąg.",
       },
       {
         question: "Kiedy powstała pierwsza stała poczta w Polsce?",
@@ -704,10 +710,10 @@ export const EPOCHS_PART_1: EpochData[] = [
     title: "Rewolucja Przemysłowa",
     shortTitle: "Przemysł",
     yearRange: "1700 – 1855",
-    subtitle: "Węgiel, para, stal i ropa — przejście od mięśni i wiatru ku epoce paliw kopalnych",
-    seoTitle: "Rewolucja Przemysłowa (1700–1855) — Maszyna parowa Watta, kolej, telegraf i Łukasiewicz | Świadek Dziejów",
+    subtitle: "Węgiel, para, stal i ropa – przejście od mięśni i wiatru ku epoce paliw kopalnych",
+    seoTitle: "Rewolucja Przemysłowa – para, kolej, nafta | Świadek Dziejów",
     seoDescription:
-      "Jak koks, silnik parowy Newcomena i Watta, mechaniczne krosna, kolej Stephensona, telegraf Morse’a oraz lampa naftowa Ignacego Łukasiewicza (1853) przekształciły świat.",
+      "Maszyna parowa Newcomena i Watta, mechaniczne krosna, kolej Stephensona, telegraf Morse’a oraz lampa naftowa i kopalnia w Bóbrce Ignacego Łukasiewicza.",
     ambientEffect: "steam",
     imageWebp: "/historia-technologii/images/epochs/industrial.webp",
     imageAlt: "Hala fabryczna epoki przemysłowej z żeliwną maszyną parową i kołem zamachowym w kłębach pary",
@@ -715,16 +721,16 @@ export const EPOCHS_PART_1: EpochData[] = [
     description:
       "Przez tysiąclecia gospodarka podlegała organicznemu limitowi siły mięśni, drewna, wiatru i spadku rzek. Ujarzmienie energii cieplnej węgla kamiennego w cylindrze parowym zerwało tę granicę, rodząc fabryki, kolej, nowoczesne miasta i głębokie napięcia społeczne.",
     pullQuote: {
-      text: "James Watt nie wymyślił pary wodnej — oddzielił gorący cylinder od zimnego skraplacza, zmniejszając zużycie węgla na tyle, że maszyna mogła opuścić podszybie kopalni i napędzić cały świat.",
+      text: "James Watt nie wymyślił pary wodnej – oddzielił gorący cylinder od zimnego skraplacza, zmniejszając zużycie węgla na tyle, że maszyna mogła opuścić podszybie kopalni i napędzić cały świat.",
       attribution: "Termodynamika i ekonomia rewolucji przemysłowej",
     },
     content: [
       "Przez niemal wszystkie epoki przednowoczesne człowiek czerpał energię z bieżącego strumienia słonecznego: plonów pól, drewna opałowego, wiatru na żaglach i nurtu rzek. Przełom w XVIII-wiecznej Wielkiej Brytanii rozpoczął się od wytopu surówki żelaza na koksie (Abraham Darby w Coalbrookdale, 1709) oraz atmosferycznej maszyny parowej Thomasa Newcomena (1712) wypompowującej wodę z zalewanych kopalń węgla.",
-      "Gdy w 1769 roku szkocki konstruktor przyrządów naukowych James Watt opatentował oddzielny kondensator pary — a wraz z przedsiębiorcą Matthew Boultonem dodał przekładnię planetarną zamieniającą ruch posuwisto-zwrotny tłoka w płynny ruch obrotowy — sprawność cieplna wzrosła kilkukrotnie. Od tej chwili przędzalnie bawełny w Lancashire nie musiały już stać nad górskimi potokami; mogły wyrastać w sercu miast przemysłowych.",
-      "Mechanizacja przędzenia i tkania zwiększyła wydajność pracy dziesięciokrotnie, lecz jej koszty społeczne w pierwszych dekadach były dramatyczne. Praca dzieci w kopalniach i przędzalniach, czternasto- i szesnastogodzinne dniówki, zadymione dzielnice robotnicze Manchesteru tak gęste od sadzy, że w południe ledwo było widać słońce, wywołały w latach 1811–1816 ruch luddystów — wykwalifikowanych tkaczy niszczących ramy dziewiarskie i krosna, które odbierały im rzemieślniczą godność i zarobek.",
-      "Kolej parowa — od otwarcia publicznej linii Stockton–Darlington (1825) i triumfu lokomotywy „Rocket” George’a i Roberta Stephensonów między Liverpoolem a Manchesterem (1829–1830) — radykalnie skurczyła przestrzeń geograficzną. Wymusiła też ujednolicenie „czasu kolejowego” w miejsce lokalnych czasów słonecznych każdego miasta.",
-      "W 1844 roku telegraf elektromagnetyczny Samuela Morse’a przesłał impulsami kodu między Waszyngtonem a Baltimore zdanie „What hath God wrought”. Po raz pierwszy w dziejach złożony komunikat tekstowy oddzielił się od fizycznego przemieszczania gońca, konia czy pociągu — otwierając epokę sieci telekomunikacyjnych.",
-      "U progu drugiej fazy industrializacji decydujący impuls wyszedł z Galicji. W 1853 roku we Lwowie farmaceuci Ignacy Łukasiewicz i Jan Zeh wyodrębnili w drodze frakcyjnej destylacji ropy bezpieczną naftę oświetleniową, a 31 lipca 1853 roku skonstruowane przez blacharza Adama Bratkowskiego lampy naftowe oświetliły nocną operację w lwowskim szpitalu na Łyczakowie. Rok później w Bóbrce pod Krosnem Łukasiewicz założył pierwszą na świecie przemysłową kopalnię ropy naftowej — dając początek globalnemu przemysłowi petrochemicznemu.",
+      "Gdy w 1769 roku szkocki konstruktor przyrządów naukowych James Watt opatentował oddzielny kondensator pary – a wraz z przedsiębiorcą Matthew Boultonem dodał przekładnię planetarną zamieniającą ruch posuwisto-zwrotny tłoka w płynny ruch obrotowy – sprawność cieplna wzrosła kilkukrotnie. Od tej chwili przędzalnie bawełny w Lancashire nie musiały już stać nad górskimi potokami; mogły wyrastać w sercu miast przemysłowych.",
+      "Mechanizacja przędzenia i tkania zwiększyła wydajność pracy dziesięciokrotnie, lecz jej koszty społeczne w pierwszych dekadach były dramatyczne. Praca dzieci w kopalniach i przędzalniach, czternasto- i szesnastogodzinne dniówki, zadymione dzielnice robotnicze Manchesteru tak gęste od sadzy, że w południe ledwo było widać słońce, wywołały w latach 1811–1816 ruch luddystów – wykwalifikowanych tkaczy niszczących ramy dziewiarskie i krosna, które odbierały im rzemieślniczą godność i zarobek.",
+      "Kolej parowa – od otwarcia publicznej linii Stockton–Darlington (1825) i triumfu lokomotywy „Rocket” George’a i Roberta Stephensonów między Liverpoolem a Manchesterem (1829–1830) – radykalnie skurczyła przestrzeń geograficzną. Wymusiła też ujednolicenie „czasu kolejowego” w miejsce lokalnych czasów słonecznych każdego miasta.",
+      "W 1844 roku telegraf elektromagnetyczny Samuela Morse’a przesłał impulsami kodu między Waszyngtonem a Baltimore zdanie „What hath God wrought”. Po raz pierwszy w dziejach złożony komunikat tekstowy oddzielił się od fizycznego przemieszczania gońca, konia czy pociągu – otwierając epokę sieci telekomunikacyjnych.",
+      "U progu drugiej fazy industrializacji decydujący impuls wyszedł z Galicji. W 1853 roku we Lwowie farmaceuci Ignacy Łukasiewicz i Jan Zeh wyodrębnili w drodze frakcyjnej destylacji ropy bezpieczną naftę oświetleniową, a 31 lipca 1853 roku skonstruowane przez blacharza Adama Bratkowskiego lampy naftowe oświetliły nocną operację w lwowskim szpitalu na Łyczakowie. Rok później w Bóbrce pod Krosnem Łukasiewicz założył pierwszą na świecie przemysłową kopalnię ropy naftowej – dając początek globalnemu przemysłowi petrochemicznemu.",
     ],
     events: [
       {
@@ -764,7 +770,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         sortYear: 1844,
         title: "Linia telegrafu elektrycznego Waszyngton–Baltimore",
         description:
-          "Samuel Morse i Alfred Vail uruchamiają dalekosiężny przekaz telegraficzny — informacja zaczyna krążyć z prędkością sygnału elektrycznego.",
+          "Samuel Morse i Alfred Vail uruchamiają dalekosiężny przekaz telegraficzny – informacja zaczyna krążyć z prędkością sygnału elektrycznego.",
         type: "success",
       },
       {
@@ -806,7 +812,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         date: "1764–1785",
         desc: "Od „Spinning Jenny” Jamesa Hargreavesa i ramy wodnej Richarda Arkwrighta po mechaniczne krosno Edmunda Cartwrighta (1785) oraz programowane kartami dziurkowanymi krosno Josepha Marie Jacquarda (1804).",
         impact:
-          "Obniżyło cenę tkanin bawełnianych o ponad 80%, a perforowane karty Jacquarda zainspirowały Charlesa Babbage’a i Adę Lovelace przy projektowaniu maszyny analitycznej — koncepcyjnego przodka komputera.",
+          "Obniżyło cenę tkanin bawełnianych o ponad 80%, a perforowane karty Jacquarda zainspirowały Charlesa Babbage’a i Adę Lovelace przy projektowaniu maszyny analitycznej – koncepcyjnego przodka komputera.",
       },
       {
         id: "cement-portlandzki",
@@ -814,7 +820,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         date: "1824",
         desc: "Angielski murarz Joseph Aspdin z Leeds opatentował spoiwo hydrauliczne uzyskiwane przez wypał drobno zmielonego wapienia z gliną, udoskonalone w latach 40. XIX w. przez jego syna Williama poprzez spiek klinkierowy w temperaturze ok. 1450°C.",
         impact:
-          "Połączony w drugiej połowie XIX w. ze stalowym zbrojeniem (żelbet) stał się podstawowym tworzywem współczesnych miast, mostów i zapór — odpowiadając dziś zarazem za ok. 7–8% globalnych emisji CO₂.",
+          "Połączony w drugiej połowie XIX w. ze stalowym zbrojeniem (żelbet) stał się podstawowym tworzywem współczesnych miast, mostów i zapór – odpowiadając dziś zarazem za ok. 7–8% globalnych emisji CO₂.",
       },
       {
         id: "kolej-zelazna",
@@ -847,7 +853,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         date: "1853–1854",
         desc: "We lwowskiej aptece „Pod Złotą Gwiazdą” Ignacy Łukasiewicz wraz z Janem Zehem oddzielił w temperaturze 200–250°C frakcję nafty świetlnej pozbawioną wybuchowych lekkich benzyn, po czym skonstruował cylindryczną lampę z dolnym dopływem powietrza i otworzył w Bóbrce (1854) pierwszą kopalnię ropy.",
         impact:
-          "Bezpieczne i tanie światło naftowe wydłużyło czas nauki i czytania milionom gospodarstw domowych na sześć lat przed odwiertem Edwina Drake’a w Pensylwanii (1859).",
+          "Bezpieczne i tanie światło naftowe (1853) wydłużyło czas nauki i czytania milionom gospodarstw domowych, a otwarta rok później kopalnia w Bóbrce (1854) wyprzedziła o pięć lat odwiert Edwina Drake’a w Pensylwanii (1859).",
         polishTrace: true,
       },
     ],
@@ -855,7 +861,7 @@ export const EPOCHS_PART_1: EpochData[] = [
       {
         id: "centralia-coal",
         badge: "Kontekst historyczno-środowiskowy · Długi cień węgla",
-        body: "Uzależnienie cywilizacji od węgla kamiennego pozostawiło trwałe ślady krajobrazowe i katastrofy górnicze — symbolem tej ceny stało się m.in. amerykańskie miasteczko Centralia w Pensylwanii, gdzie podziemny pożar pokładów antracytu płonie nieprzerwanie od maja 1962 roku.",
+        body: "Uzależnienie cywilizacji od węgla kamiennego pozostawiło trwałe ślady krajobrazowe i katastrofy górnicze – symbolem tej ceny stało się m.in. amerykańskie miasteczko Centralia w Pensylwanii, gdzie podziemny pożar pokładów antracytu płonie nieprzerwanie od maja 1962 roku.",
         sources: "D. DeKok, Fire Underground: The Ongoing Tragedy of the Centralia Mine Fire (2009); materiał filmowy Świadka Dziejów.",
       },
     ],
@@ -870,7 +876,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         citation: "Standage, T. (1998). The Victorian Internet: The Remarkable Story of the Telegraph. Walker & Co.",
       },
       {
-        citation: "Franaszek, P., Grata, P., Majewski, A., Zamojski, G. (2021). Ignacy Łukasiewicz — nafciarz, wynalazca, filantrop. Muzeum Przemysłu Naftowego i Gazowniczego im. I. Łukasiewicza w Bóbrce.",
+        citation: "Franaszek, P., Grata, P., Majewski, A., Zamojski, G. (2021). Ignacy Łukasiewicz – nafciarz, wynalazca, filantrop. Muzeum Przemysłu Naftowego i Gazowniczego im. I. Łukasiewicza w Bóbrce.",
       },
     ],
     videos: [
@@ -889,7 +895,7 @@ export const EPOCHS_PART_1: EpochData[] = [
       },
       {
         href: "/historia-polski/romantyzm/",
-        title: "Ziemie polskie w dobie zaborów i początków industrializacji — Historia Polski",
+        title: "Ziemie polskie w dobie zaborów i początków industrializacji – Historia Polski",
         kind: "chapter",
         badge: "Historia Polski",
       },
@@ -903,7 +909,7 @@ export const EPOCHS_PART_1: EpochData[] = [
       {
         question: "Dlaczego Ignacy Łukasiewicz jest uznawany za pioniera światowego przemysłu naftowego?",
         answer:
-          "W 1853 roku we Lwowie Łukasiewicz i Jan Zeh wyodrębnili metodą destylacji bezpieczną naftę oświetleniową i skonstruowali pierwszą lampę naftową, a w 1854 roku Łukasiewicz założył w Bóbrce pod Krosnem najstarszą na świecie przemysłową kopalnię ropy — pięć lat przed odwiertem Drake’a w USA.",
+          "W 1853 roku we Lwowie Łukasiewicz i Jan Zeh wyodrębnili metodą destylacji bezpieczną naftę oświetleniową i skonstruowali pierwszą lampę naftową, a w 1854 roku Łukasiewicz założył w Bóbrce pod Krosnem najstarszą na świecie przemysłową kopalnię ropy – pięć lat przed odwiertem Drake’a w USA.",
       },
       {
         question: "Kim byli luddyści i dlaczego niszczyli maszyny?",
@@ -921,9 +927,9 @@ export const EPOCHS_PART_1: EpochData[] = [
     shortTitle: "Elektryczność",
     yearRange: "1855 – 1920",
     subtitle: "Sieci energetyczne, fale radiowe, stal, lotnictwo i odkrycie promieniotwórczości",
-    seoTitle: "Era Elektryczności (1855–1920) — Edison, Tesla, Skłodowska-Curie, Prószyński i lot Wrightów | Świadek Dziejów",
+    seoTitle: "Era Elektryczności – Tesla, Edison, Curie | Świadek Dziejów",
     seoDescription:
-      "Druga rewolucja przemysłowa: telefon Bella, elektrownie Edisona, prąd przemienny Tesli (i mity „wojny prądów”), pleograf Prószyńskiego, odkrycia Marii Skłodowskiej-Curie, Cuszima i Titanic.",
+      "Druga rewolucja przemysłowa: telefon Bella, sieci Edisona i Tesli, pleograf Prószyńskiego, odkrycia Marii Skłodowskiej-Curie, lot Wrightów i Cuszima.",
     ambientEffect: "electric",
     imageWebp: "/historia-technologii/images/epochs/electric.webp",
     imageAlt: "Wysokonapięciowe wyładowania elektryczne w laboratorium z przełomu XIX i XX wieku",
@@ -931,16 +937,16 @@ export const EPOCHS_PART_1: EpochData[] = [
     description:
       "Druga rewolucja przemysłowa połączyła laboratorium badawcze z wielkim kapitałem. Elektryczność oświetliła metropolie, fale elektromagnetyczne zerwały uwięź kabli, silnik spalinowy uniósł człowieka w powietrze, a w paryskiej szopie Maria Skłodowska-Curie otworzyła drzwi do wnętrza atomu.",
     pullQuote: {
-      text: "Największym wynalazkiem końca XIX wieku nie była pojedyncza żarówka ani prądnica, lecz przemysłowe laboratorium badawcze — instytucja zamieniająca odkrycia fizyki w masową infrastrukturę.",
+      text: "Największym wynalazkiem końca XIX wieku nie była pojedyncza żarówka ani prądnica, lecz przemysłowe laboratorium badawcze – instytucja zamieniająca odkrycia fizyki w masową infrastrukturę.",
       attribution: "Druga rewolucja przemysłowa",
     },
     content: [
-      "Druga połowa XIX stulecia przyniosła jakościowo nową relację między nauką teoretyczną a inżynierią. Równania elektromagnetyzmu Jamesa Clerka Maxwella (1865) i doświadczenia Heinricha Hertza z falami radiowymi (1887–1888) wyprzedziły wynalazki praktyczne, zamiast — jak w epoce maszyny parowej — tłumaczyć je po fakcie. Równocześnie grusza Bessemera (1856) i piece martenowskie obniżyły koszt wytopu stali o ponad 80%, umożliwiając budowę mostów kratownicowych, transatlantyków i szkieletów wieżowców obsługiwanych windami z hamulcem bezpieczeństwa Elishy Otisa.",
-      "W 1879 roku w Menlo Park Thomas Alva Edison udoskonalił żarówkę z wysokooporowym żarnikiem węglowym, ale jego prawdziwym dziełem była otwarta w 1882 roku na Manhattanie elektrownia Pearl Street — kompletny system wytwarzania, rozdziału i opomiarowania prądu stałego (DC). Ponieważ niskonapięciowy prąd stały tracił energię już po niespełna dwóch kilometrach przesyłu, przewagę zdobył wielofazowy system prądu przemiennego (AC) opatentowany przez Nikolę Teslę (1887–1888), wdrożony przez George’a Westinghouse’a w elektrowni wodnej na wodospadzie Niagara (1895) oraz rozwinięty w trójfazowy przesył dalekosiężny przez Michała Doliwo-Dobrowolskiego (1891).",
+      "Druga połowa XIX stulecia przyniosła jakościowo nową relację między nauką teoretyczną a inżynierią. Równania elektromagnetyzmu Jamesa Clerka Maxwella (1865) i doświadczenia Heinricha Hertza z falami radiowymi (1887–1888) wyprzedziły wynalazki praktyczne, zamiast – jak w epoce maszyny parowej – tłumaczyć je po fakcie. Równocześnie grusza Bessemera (1856) i piece martenowskie obniżyły koszt wytopu stali o ponad 80%, umożliwiając budowę mostów kratownicowych, transatlantyków i szkieletów wieżowców obsługiwanych windami z hamulcem bezpieczeństwa Elishy Otisa.",
+      "W 1879 roku w Menlo Park Thomas Alva Edison udoskonalił żarówkę z wysokooporowym żarnikiem węglowym, ale jego prawdziwym dziełem była otwarta w 1882 roku na Manhattanie elektrownia Pearl Street – kompletny system wytwarzania, rozdziału i opomiarowania prądu stałego (DC). Ponieważ niskonapięciowy prąd stały tracił energię już po niespełna dwóch kilometrach przesyłu, przewagę zdobył wielofazowy system prądu przemiennego (AC) opatentowany przez Nikolę Teslę (1887–1888), wdrożony przez George’a Westinghouse’a w elektrowni wodnej na wodospadzie Niagara (1895) oraz rozwinięty w trójfazowy przesył dalekosiężny przez Michała Doliwo-Dobrowolskiego (1891).",
       "Komunikacja i kultura wkroczyły w erę dźwięku oraz ruchomego obrazu. Po opatentowaniu telefonu przez Alexandra Grahama Bella w 1876 r. (poprzedzonego konstrukcjami Antonia Meucciego i równoczesnym zgłoszeniem Elishy Graya) oraz transmisjach radiowych Guglielma Marconiego (1895–1901) narodziła się kinematografia. Jeszcze przed paryskim pokazem braci Lumière z grudnia 1895 r. polski wynalazca Kazimierz Prószyński skonstruował w 1894 r. w Warszawie pleograf (aparat zdjęciowo-projekcyjny), a później ręczną kamerę reporterską aeroskop (1909), podczas gdy Jan Szczepanik rozwijał barwną fotografię, tkactwo fotoelektryczne i kamizelkę kuloodporną z tkaniny jedwabnej.",
-      "W grudniu 1898 roku w Paryżu Maria Skłodowska-Curie wraz z mężem Pierre’em Curie ogłosiła odkrycie dwóch nieznanych pierwiastków — polonu (nazwanego na cześć zniewolonej ojczyzny uczonej) oraz radu — wprowadzając samo pojęcie promieniotwórczości. Przetworzenie ton blendy smolistej z Jáchymova udowodniło, że atom nie jest niepodzielną kulką materii, lecz kryje gigantyczne pokłady energii wewnętrznej.",
+      "W grudniu 1898 roku w Paryżu Maria Skłodowska-Curie wraz z mężem Pierre’em Curie ogłosiła odkrycie dwóch nieznanych pierwiastków – polonu (nazwanego na cześć zniewolonej ojczyzny uczonej) oraz radu – wprowadzając samo pojęcie promieniotwórczości. Przetworzenie ton blendy smolistej z Jáchymova udowodniło, że atom nie jest niepodzielną kulką materii, lecz kryje gigantyczne pokłady energii wewnętrznej.",
       "17 grudnia 1903 roku na wydmach Kitty Hawk bracia Orville i Wilbur Wright wykonali pierwszy sterowany lot silnikowy samolotem cięższym od powietrza (12 sekund, 36,5 metra). Zaledwie dekadę później samoloty prowadziły już rozpoznanie i walki powietrzne nad okopami I wojny światowej.",
-      "Nowa technika morska — stalowe pancerniki, dalmierze optyczne, kotły wysokociśnieniowe i radiotelegrafia — ujawniła zarówno swą niszczycielską precyzję podczas bitwy pod Cuszimą (27–28 maja 1905 r.), gdzie japońska flota admirała Tōgō rozgromiła rosyjską II Eskadrę Pacyfiku po 33 000 km rejsu węglowego wokół Afryki, jak i kruchą pychę konstruktorów w nocy z 14 na 15 kwietnia 1912 r., gdy po zderzeniu z górą lodową zatonął RMS „Titanic” — choć nadawany drogą radiową sygnał wzywający pomocy uratował 710 rozbitków na pokładzie „Carpathii”.",
+      "Nowa technika morska – stalowe pancerniki, dalmierze optyczne, kotły wysokociśnieniowe i radiotelegrafia – ujawniła zarówno swą niszczycielską precyzję podczas bitwy pod Cuszimą (27–28 maja 1905 r.), gdzie japońska flota admirała Tōgō rozgromiła rosyjską II Eskadrę Pacyfiku po 33 000 km rejsu węglowego wokół Afryki, jak i kruchą pychę konstruktorów w nocy z 14 na 15 kwietnia 1912 r., gdy po zderzeniu z górą lodową zatonął RMS „Titanic” – choć nadawany drogą radiową sygnał wzywający pomocy uratował 710 rozbitków na pokładzie „Carpathii”.",
     ],
     events: [
       {
@@ -1027,7 +1033,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         date: "1876",
         desc: "Przetwornik elektromagnetyczny przekształcający falę akustyczną w modulowany prąd w przewodzie miedzianym (poprzedzony eksperymentami Antonia Meucciego z „teletrofono”, uhonorowanymi przez Izbę Reprezentantów USA w 2002 r., oraz patentem Bella z 14 II 1876 r.).",
         impact:
-          "Zapoczątkował symetryczną komunikację głosową w czasie rzeczywistym i wykształcił rozległe sieci komutacji, z których w XX wieku wyrosły Bell Labs — kolebka tranzystora, teorii informacji Shannona i systemu Unix.",
+          "Zapoczątkował symetryczną komunikację głosową w czasie rzeczywistym i wykształcił rozległe sieci komutacji, z których w XX wieku wyrosły Bell Labs – kolebka tranzystora, teorii informacji Shannona i systemu Unix.",
       },
       {
         id: "zarowka-i-siec",
@@ -1043,7 +1049,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         date: "1888–1891",
         desc: "Silnik indukcyjny wirującego pola magnetycznego Nikoli Tesli (1888) oraz trójfazowa linia przesyłowa Lauffen–Frankfurt (175 km ze sprawnością 75%) skonstruowana w 1891 r. przez Michała Doliwo-Dobrowolskiego pokazały, jak za pomocą transformatorów przesyłać prąd wysokiego napięcia na wielkie dystanse i bezpiecznie obniżać go w domach.",
         impact:
-          "Stał się uniwersalnym krwobiegiem energetycznym współczesnej cywilizacji — od oświetlenia i kolei elektrycznej po zasilanie serwerowni.",
+          "Stał się uniwersalnym krwobiegiem energetycznym współczesnej cywilizacji – od oświetlenia i kolei elektrycznej po zasilanie serwerowni.",
         polishTrace: true,
       },
       {
@@ -1067,7 +1073,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         id: "kinematografia-i-proszynski",
         name: "Kinematografia: od pleografu Prószyńskiego po aeroskop",
         date: "1894–1909",
-        desc: "Kazimierz Prószyński zbudował w 1894 r. w Warszawie pleograf z celuloidową taśmą perforowaną między klatkami, w grudniu 1895 r. bracia Lumière zaprezentowali lekki kinematograf w Grand Café, a w 1909 r. Prószyński opatentował aeroskop — pierwszą na świecie ręczną kamerę filmową napędzaną sprężonym powietrzem ze stabilizacją żyroskopową.",
+        desc: "Kazimierz Prószyński zbudował w 1894 r. w Warszawie pleograf z celuloidową taśmą perforowaną między klatkami, w grudniu 1895 r. bracia Lumière zaprezentowali lekki kinematograf w Grand Café, a w 1909 r. Prószyński opatentował aeroskop – pierwszą na świecie ręczną kamerę filmową napędzaną sprężonym powietrzem ze stabilizacją żyroskopową.",
         impact:
           "Uczynił ruchomy obraz masową sztuką XX wieku oraz narzędziem nowoczesnego reportażu dokumentalnego (aeroskopem sfilmowano m.in. koronację Jerzego V w 1911 r. i fronty I wojny światowej).",
         polishTrace: true,
@@ -1078,7 +1084,7 @@ export const EPOCHS_PART_1: EpochData[] = [
         date: "1903",
         desc: "Kluczem do sukcesu braci Wright nie była sama moc silnika, lecz badanie profili skrzydeł we własnym tunelu aerodynamicznym oraz zintegrowane sterowanie w trzech osiach (pochylenie, odchylenie i przechylenie poprzez skręcanie końcówek płatów).",
         impact:
-          "Otworzyło przestrzeń powietrzną dla komunikacji pasażerskiej, poczty lotniczej i fotografii lotniczej — ale także dla strategicznych bombardowań miast XX wieku.",
+          "Otworzyło przestrzeń powietrzną dla komunikacji pasażerskiej, poczty lotniczej i fotografii lotniczej – ale także dla strategicznych bombardowań miast XX wieku.",
       },
     ],
     editorialNotes: [
@@ -1133,13 +1139,13 @@ export const EPOCHS_PART_1: EpochData[] = [
       },
       {
         href: "/milionerzy-1923",
-        title: "Milionerzy bez chleba (1923) — symulator gospodarki i prasy banknotowej II RP",
+        title: "Milionerzy bez chleba (1923) – symulator gospodarki i prasy banknotowej II RP",
         kind: "app",
         badge: "Gra historyczna",
       },
       {
         href: "/historia-polski/niepodleglosc/",
-        title: "Odzyskanie niepodległości i scalanie sieci kolejowych trzech zaborów — Historia Polski",
+        title: "Odzyskanie niepodległości i scalanie sieci kolejowych trzech zaborów – Historia Polski",
         kind: "chapter",
         badge: "Historia Polski",
       },

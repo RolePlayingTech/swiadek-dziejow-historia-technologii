@@ -1,4 +1,4 @@
-import { trackGoal } from "../lib/analytics";
+import { trackGoal, trackPageview } from "../lib/analytics";
 import type { QuizQuestion } from "../data/quiz";
 
 function prefersReducedMotion(): boolean {
@@ -140,7 +140,8 @@ function initTimelineFilters(): void {
       applyFilters();
       if (currentMode !== "all") {
         trackGoal("tech_epoch_milestone", {
-          term: `filter:${currentMode}`,
+          context: `filter:${currentMode}`,
+          placement: `filter_${currentMode}`,
           dedupeKey: `tech_filter_${currentMode}`,
         });
       }
@@ -168,7 +169,8 @@ function initLineageTabs(): void {
     }
     if (moveFocus) nextTab.focus();
     trackGoal("tech_epoch_milestone", {
-      term: `lineage:${id}`,
+      context: `lineage:${id}`,
+      placement: `lineage_${id}`,
       dedupeKey: `tech_lineage_${id}`,
     });
   };
@@ -268,7 +270,7 @@ function initQuiz(): void {
     if (verdictEl) {
       verdictEl.textContent = isCorrect
         ? "Poprawna odpowiedź źródłowa"
-        : "Mit obiegowy — sprawdź wyjaśnienie";
+        : "Mit obiegowy – sprawdź wyjaśnienie";
       verdictEl.style.color = isCorrect ? "var(--success)" : "var(--danger)";
     }
     if (explEl) explEl.textContent = q.explanation;
@@ -286,7 +288,8 @@ function initQuiz(): void {
   const renderSummary = () => {
     if (!optionsEl || !questionEl) return;
     trackGoal("tech_epoch_milestone", {
-      term: `ep:quiz_score_${score}_of_${questions.length}`,
+      context: `ep:quiz_score_${score}_of_${questions.length}`,
+      placement: `quiz_${score}_of_${questions.length}`,
       dedupeKey: "tech_quiz_complete",
     });
 
@@ -300,7 +303,7 @@ function initQuiz(): void {
           ? "Znakomity warsztat krytyczny historyka techniki!"
           : score >= 5
             ? "Solidna orientacja w dziejach wynalazków!"
-            : "Dobra rozgrzewka — zajrzyj do przypisów źródłowych w monografiach epok!";
+            : "Dobra rozgrzewka – zajrzyj do przypisów źródłowych w monografiach epok!";
       verdictEl.style.color = "var(--accent-bright)";
     }
     if (explEl) {
@@ -345,7 +348,8 @@ function initVideoFacadesAndAnalytics(): void {
             viewedEpochs.add(id);
             if (viewedEpochs.size === 4) {
               trackGoal("tech_epoch_milestone", {
-                term: `ep:${id}_explored_4`,
+                context: `ep:${id}_explored_4`,
+                placement: `explored_4_${id}`,
                 dedupeKey: "tech_explored_4_epochs",
               });
             }
@@ -363,7 +367,8 @@ function initVideoFacadesAndAnalytics(): void {
       const details = ev.target as HTMLDetailsElement | null;
       if (!details || !details.open || !details.dataset.inventionId) return;
       trackGoal("tech_epoch_milestone", {
-        term: `ep:${details.dataset.epochId || "hub"}_inv:${details.dataset.inventionId}`,
+        context: `ep:${details.dataset.epochId || "hub"}_inv:${details.dataset.inventionId}`,
+        placement: `inv_${details.dataset.inventionId}`,
         dedupeKey: `tech_inv_${details.dataset.inventionId}`,
       });
     },
@@ -380,7 +385,9 @@ function initVideoFacadesAndAnalytics(): void {
       if (!vid) return;
       const epochSlug = ytBtn.dataset.ytEpoch || "historia-technologii";
       trackGoal("video_embed_play_intent", {
-        term: `vid:${vid}_slug:${epochSlug}`,
+        context: `vid:${vid}_slug:${epochSlug}`,
+        videoId: vid,
+        placement: `epoch_${epochSlug}`,
         dedupeKey: `yt_play_${vid}`,
       });
 
@@ -401,7 +408,10 @@ function initVideoFacadesAndAnalytics(): void {
       const vid = anchor.dataset.ytOutbound;
       const loc = anchor.dataset.ytLoc || "tech_history";
       trackGoal("outbound_youtube_click", {
-        term: `vid:${vid}_loc:${loc}`,
+        context: `vid:${vid}_loc:${loc}`,
+        videoId: vid,
+        placement: loc,
+        keepalive: true,
       });
       return;
     }
@@ -414,15 +424,20 @@ function initVideoFacadesAndAnalytics(): void {
         // ignore
       }
       trackGoal("outbound_source_click", {
-        term: `src:${domain}_slug:${anchor.dataset.sourceLink}`,
+        context: `src:${domain}_slug:${anchor.dataset.sourceLink}`,
+        placement: domain,
         dedupeKey: `src_${anchor.href}`,
+        keepalive: true,
       });
       return;
     }
 
     if (anchor.dataset.ecoDest) {
+      const dest = anchor.dataset.ecoDest;
       trackGoal("eco_cross_nav", {
-        term: `to:${anchor.dataset.ecoDest}_from:historia-technologii`,
+        context: `to:${dest}_from:historia-technologii`,
+        placement: `tech_to_${dest.replace(/^https?:\/\//, "").replace(/^\/+/, "")}`,
+        keepalive: true,
       });
     }
   });
@@ -537,3 +552,4 @@ initLineageTabs();
 initQuiz();
 initVideoFacadesAndAnalytics();
 initAmbientCanvases();
+trackPageview();

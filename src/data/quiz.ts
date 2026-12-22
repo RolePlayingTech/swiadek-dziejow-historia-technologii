@@ -24,7 +24,7 @@ export const HISTORY_TECH_QUIZ: QuizQuestion[] = [
     ],
     correctIndex: 0,
     explanation:
-      "Pierwsze tarcze obrotowe służyły garncarzom do symetrycznego toczenia ceramiki. Dopiero kilkaset lat później połączono pełne koło tarczowe z osią wozów ciągnionych przez woły — czego jednym z najstarszych świadectw na świecie jest rysunek na wazie z Bronocic w Małopolsce (ok. 3500–3350 p.n.e.).",
+      "Pierwsze tarcze obrotowe służyły garncarzom do symetrycznego toczenia ceramiki. Dopiero kilkaset lat później połączono pełne koło tarczowe z osią wozów ciągnionych przez woły – czego jednym z najstarszych świadectw na świecie jest rysunek na wazie z Bronocic w Małopolsce (ok. 3500–3350 p.n.e.).",
     sourceLabel: "Zobacz Epokę 01: Kamień i Ogień",
     sourceHref: "/historia-technologii/kamien-i-ogien",
   },
@@ -53,7 +53,7 @@ export const HISTORY_TECH_QUIZ: QuizQuestion[] = [
     options: [
       "Na podstawie rzymskich kronik kupców szlaku bursztynowego",
       "Wyłącznie za pomocą wczesnego datowania radiowęglowego ceramiki",
-      "Dzięki dendrochronologii — analizie szerokości rocznych przyrostów słojów drewna dębowego",
+      "Dzięki dendrochronologii – analizie szerokości rocznych przyrostów słojów drewna dębowego",
       "Na podstawie inskrypcji runicznych wyrytych na bramie wjazdowej grodu",
     ],
     correctIndex: 2,
@@ -92,7 +92,7 @@ export const HISTORY_TECH_QUIZ: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation:
-      "Surowa ropa naftowa zawiera lotne węglowodory grożące eksplozją w zwykłej lampie olejnej. Dopiero destylacja frakcyjna i specjalna konstrukcja palnika z cylindrem blacharza Adama Bratkowskiego pozwoliły oświetlić lwowską salę operacyjną 31 lipca 1853 r. — sześć lat przed odwiertem Drake’a w USA.",
+      "Surowa ropa naftowa zawiera lotne węglowodory grożące eksplozją w zwykłej lampie olejnej. Dopiero destylacja frakcyjna i specjalna konstrukcja palnika z cylindrem blacharza Adama Bratkowskiego pozwoliły oświetlić lwowską salę operacyjną 31 lipca 1853 r. – sześć lat przed odwiertem Drake’a w USA.",
     sourceLabel: "Zobacz Epokę 04: Rewolucja Przemysłowa",
     sourceHref: "/historia-technologii/rewolucja-przemyslowa",
   },
@@ -102,7 +102,7 @@ export const HISTORY_TECH_QUIZ: QuizQuestion[] = [
     epochLabel: "Epoka 05 · Era Elektryczności",
     question: "Dlaczego opowieść, jakoby Thomas Edison zabił słonicę Topsy prądem przemiennym podczas „wojny prądów” z Nikolą Teslą, jest mitem historycznym?",
     options: [
-      "Topsy zginęła w 1903 r. z decyzji właścicieli parku Luna Park na Coney Island — całą dekadę po zakończeniu „wojny prądów”",
+      "Topsy zginęła w 1903 r. z decyzji właścicieli parku Luna Park na Coney Island – całą dekadę po zakończeniu „wojny prądów”",
       "W rzeczywistości użyto wyłącznie baterii niskonapięciowego prądu stałego",
       "Zdarzenie to miało miejsce w Paryżu podczas Wystawy Światowej w 1889 roku",
       "Nikola Tesla nigdy nie zajmował się prądem przemiennym, pracując wyłącznie nad prądem stałym",
@@ -178,7 +178,7 @@ export const HISTORY_TECH_QUIZ: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation:
-      "W grudniu 2015 r. (misja Orbcomm-2) stopień wylądował na lądzie w LZ-1, natomiast wszystkie próby lądowania na barce oceanicznej w 2015 r. kończyły się rozbiciem rakiety — pierwsze udane posadzenie na barce ASDS osiągnięto 8 kwietnia 2016 r. w misji CRS-8.",
+      "W grudniu 2015 r. (misja Orbcomm-2) stopień wylądował na lądzie w LZ-1, natomiast wszystkie próby lądowania na barce oceanicznej w 2015 r. kończyły się rozbiciem rakiety – pierwsze udane posadzenie na barce ASDS osiągnięto 8 kwietnia 2016 r. w misji CRS-8.",
     sourceLabel: "Zobacz Epokę 09: Era Mobilna i Chmury",
     sourceHref: "/historia-technologii/era-mobilna-i-chmury",
   },
